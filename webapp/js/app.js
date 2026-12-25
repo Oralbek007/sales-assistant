@@ -1,3 +1,4 @@
+import { aiAssistant } from "./ai.js";
 import { library, fill, candidates, personalize } from "./scripts.js";
 import { match } from "./search.js";
 import { read, save } from "./storage.js";
@@ -8,6 +9,7 @@ const $ = (s) => document.querySelector(s),
   modal = $("dialog");
 const state = {
   fav: [],
+  generated: [],
   recent: [],
   custom: [],
   theme: "auto",
@@ -47,7 +49,7 @@ let page = 0,
   q = "",
   filters = {},
   timer;
-const all = () => [...state.custom, ...items];
+const all = () => [...state.custom, ...state.generated, ...items];
 const byId = (id) => all().find((s) => s.id === id);
 function el(tag, text = "", cls = "") {
   let e = document.createElement(tag);
@@ -115,6 +117,13 @@ function favorite(s, labelled = false) {
       state.fav = state.fav.includes(s.id)
         ? state.fav.filter((x) => x !== s.id)
         : [s.id, ...state.fav];
+      if (
+        s.id.startsWith("ai_") &&
+        state.fav.includes(s.id) &&
+        !state.generated.some((x) => x.id === s.id)
+      )
+        state.generated.unshift(s);
+      state.generated = state.generated.filter((x) => state.fav.includes(x.id));
       save(state);
       update();
       render();
@@ -228,6 +237,21 @@ function controls(f, update, keys = Object.keys(opts)) {
     );
   return wrap;
 }
+function bookmark(params, message) {
+  const existing = state.generated.find(
+    (x) => x.message === message && x.language === params.language,
+  );
+  const id = existing?.id || "ai_" + crypto.randomUUID();
+  const entry = existing || {
+    ...params,
+    id,
+    message,
+    keywords: [],
+    category: id,
+    title: { ru: "Ответ AI", kk: "AI жауабы" },
+  };
+  return favorite(entry, true);
+}
 function builder() {
   const f = {
     type: "obj",
@@ -252,7 +276,8 @@ function builder() {
     grid = el("div", "", "grid"),
     slot = el("div");
   status.setAttribute("aria-live", "polite");
-  const find = () => candidates(items.concat(state.custom), f, context.value);
+  const find = () =>
+    candidates(items.concat(state.custom, state.generated), f, context.value);
   const submit = btn("Подобрать сообщение", () => result(find(), 0), "primary");
   function update() {
     const list = find();
@@ -575,7 +600,25 @@ function render() {
       );
       if (a.length) popular.append(btn(title(a[0]), () => detail(a[0], a)));
     }
-    root.append(hero, quick, el("h2", "Частые возражения"), popular);
+    const ai = btn(
+      "✦ AI-помощник",
+      () =>
+        aiAssistant({
+          el,
+          input,
+          select,
+          btn,
+          show,
+          modal,
+          opts,
+          language: state.lang,
+          copy,
+          builder,
+          bookmark,
+        }),
+      "primary ai-open",
+    );
+    root.append(hero, quick, ai, el("h2", "Частые возражения"), popular);
     let pool = items.filter(
       (s) =>
         s.type === "follow" &&

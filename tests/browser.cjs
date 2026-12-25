@@ -28,6 +28,12 @@ const { chromium } = require("playwright-core"),
     p.on("pageerror", (e) => errors.push(e.message));
     const click = (s) => p.locator(s).first().click();
     await p.goto(base);
+    await click(".ai-open");
+    await click("dialog .primary");
+    await p.waitForSelector('dialog :text("через меню Telegram")');
+    await click('dialog :text("Открыть конструктор")');
+    await p.waitForSelector('dialog :text("Подобрать сообщение")');
+    await click('dialog :text("Закрыть")');
     await click(".popular button");
     for (const file of [
       "assets/logo.svg",
@@ -155,6 +161,64 @@ const { chromium } = require("playwright-core"),
       };
     });
     await p.reload();
+    await p.evaluate(() => (window.Telegram.WebApp.initData = "synthetic"));
+    const api =
+      "https://hogwarts-sales-ai.oralbekzainullin-07.workers.dev/api/generate";
+    let limited = true;
+    await p.route(api, async (route) => {
+      const req = route.request();
+      assert.equal(req.headers()["x-telegram-init-data"], "synthetic");
+      assert(!/ТестИмя|77777777/.test(req.postData()));
+      await route.fulfill({
+        status: limited ? 429 : 200,
+        headers: {
+          "Access-Control-Allow-Origin": "https://username.github.io",
+        },
+        json: limited
+          ? { error: "quota" }
+          : {
+              objection: "Стоимость",
+              motivation: "Бюджет",
+              strategy: "Уточнить",
+              responses: ["Сравним расходы?", "Что важно?", "Рассмотрим план?"],
+              nextStep: "Выслушать",
+            },
+      });
+    });
+    await click(".ai-open");
+    await p.fill(field("Имя клиента"), "ТестИмя");
+    await p.fill(field("Сообщение клиента"), "ТестИмя +77777777777 дорого");
+    await p.selectOption(field("Клиент"), "parent");
+    await click("dialog .primary");
+    await p.waitForSelector('dialog :text("Квота Gemini")');
+    limited = false;
+    await click("dialog .primary");
+    await p.waitForSelector("dialog article");
+    assert.equal(await p.locator("dialog article").count(), 3);
+    await fits();
+    assert.equal(
+      await p.inputValue(field("Ответ 1")),
+      "Здравствуйте, ТестИмя! Сравним расходы?",
+    );
+    await click('dialog button:text-is("Другой вариант")');
+    assert.equal(
+      await p.evaluate(() => document.activeElement.getAttribute("aria-label")),
+      "Ответ 2",
+    );
+    await click('dialog button:text-is("Редактировать")');
+    await p.fill(field("Ответ 1"), "ЛичнаяПравка");
+    await click('dialog button:text-is("Копировать")');
+    assert.equal(
+      await p.evaluate(() => navigator.clipboard.readText()),
+      "ЛичнаяПравка",
+    );
+    await click('dialog button:text-is("В избранное")');
+    const store = await p.evaluate(() => JSON.stringify(localStorage));
+    assert(
+      store.includes("Сравним расходы?") &&
+        !/ЛичнаяПравка|ТестИмя|77777777/.test(store),
+    );
+    await click('dialog :text("Закрыть")');
     await click("nav button:nth-child(3)");
     await p.selectOption('[aria-label="Этап"]', "4");
     assert.equal(await p.locator("article").count(), 8);

@@ -6,33 +6,51 @@
 
 GitHub Pages раздаёт статические файлы по HTTPS. Кнопка меню Telegram открывает страницу напрямую. Поиск, конструктор, фильтры, копирование и хранение настроек работают в браузере или Telegram WebView. Для этого не нужны Python, база данных, токен в браузере, локальный сервер или открытый редактор. После публикации Mac можно выключить. Для загрузки нужны интернет и доступность GitHub Pages. Непрерывная доступность сервиса не гарантируется.
 
-## Публикация на GitHub Pages и подключение Telegram
+## AI-помощник
 
-1. На GitHub выберите **New repository**, создайте пустой публичный репозиторий с основной веткой `main`. Для такого сайта достаточно GitHub Free. Весь репозиторий будет общедоступен.
-2. Только после проверки и одобрения публикации загрузите **содержимое** папки `hogwarts-sales-assistant` в корень репозитория. Проверьте, что видны `.github/workflows/deploy.yml`, `tests/` и `webapp/`. Пример для нового локального репозитория приведён ниже. Не загружайте .env, токены, частные скрипты и данные клиентов.
-3. В **Settings → Pages → Build and deployment → Source** выберите **GitHub Actions**. Если первый запуск произошёл до включения Pages, откройте **Actions → Deploy Mini App → Run workflow**, выберите main. Дождитесь успешного завершения.
-4. Скопируйте HTTPS-ссылку из результата задания deploy или Settings → Pages. Обычно это `https://USERNAME.github.io/REPOSITORY/`. Сохраните имя репозитория и завершающий слеш. Проверьте сайт в браузере телефона.
-5. Откройте [@BotFather](https://t.me/BotFather). Если бота ещё нет, создайте его через `/newbot` и сохраните токен в секрете.
-6. Отправьте `/setmenubutton`.
-7. Выберите своего бота.
-8. Введите полученный HTTPS-адрес и подпись «Открыть помощник» по подсказкам BotFather.
-9. В личном чате с ботом нажмите кнопку меню. Выключите компьютер, закройте Mini App и снова откройте её на телефоне. Проверьте поиск, копирование и сохранение избранного. Для этой проверки отвечающий на команды бот не требуется.
+На главной нажмите **AI-помощник**. Введите сообщение без контактов, выберите аудиторию, язык, стиль и тип. По желанию добавьте имя и контекст. После генерации доступны разбор ситуации, возможная мотивация, стратегия, следующий шаг и три ответа. «Другой вариант» переключает готовые карточки без расхода квоты. «Редактировать» открывает текст для изменения. Проверьте ответ перед копированием.
 
-Пример первой загрузки после одобрения. Замените USERNAME и REPOSITORY. Перед commit проверьте список файлов и содержимое изменений.
+Имя добавляется на устройстве. Браузер удаляет из текста введённое имя и распространённые форматы контактов. Worker обрабатывает оставшийся текст в памяти и передаёт Gemini только распознанные темы, параметры и публичные материалы. Не вводите персональные данные в переписку. В избранном сохраняется только выбранная исходная реплика модели без локального имени и правок. Обычный конструктор работает без Gemini, в том числе при ошибке входа, сети или квоты.
+
+## Обновление существующих сервисов
+
+Для [репозитория](https://github.com/Oralbek007/sales-assistant) настроен GitHub Actions. Worker и приложение обновляются отдельно. Команды публикации выполняйте только после явного одобрения. Действующие секреты храните исключительно в Cloudflare. Проверьте тарифы, название Worker и историю миграций по [инструкции Worker](worker/README.md).
+
+Сначала из корня проекта выполните локальные проверки.
 
 ```sh
-git init -b main
-git add .github .gitignore .env.example README.md requirements.txt tests bot webapp
-git status
-git diff --cached
-git commit -m "Deploy static Hogwarts Sales Assistant"
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
-git push -u origin main
+cd worker
+npm ci
+npm test
+npm run check
 ```
 
-В дальнейшем push в main с изменениями в webapp или deploy.yml автоматически запускает проверки и публикацию только webapp. Проверяйте изменения **до** слияния. При добавлении публичных файлов обновите список в tests/test_public.py. Автоматическая проверка обнаруживает лишь некоторые форматы секретов. Все пути приложения относительные, кроме внешнего SDK Telegram. Не меняйте их на пути от корня домена.
+После разрешения, находясь в worker, проверьте существующую цель и введите недостающие секреты через скрытые запросы Wrangler. ALLOWED_USER_IDS содержит разрешённые числовые Telegram ID через запятую. Используйте новый токен взамен раскрытого.
 
-Справка — [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) и [кнопка меню Telegram](https://core.telegram.org/bots/webapps#launching-mini-apps-from-the-menu-button).
+```sh
+npx wrangler login
+npx wrangler whoami
+npx wrangler deployments list --name hogwarts-sales-ai
+npx wrangler secret put GEMINI_API_KEY --name hogwarts-sales-ai
+npx wrangler secret put BOT_TOKEN --name hogwarts-sales-ai
+npx wrangler secret put ALLOWED_USER_IDS --name hogwarts-sales-ai
+npm run deploy
+curl -fsS https://hogwarts-sales-ai.oralbekzainullin-07.workers.dev/health
+cd ..
+```
+
+После отдельного одобрения отправки проекта проверьте origin и состав коммита в ветке main.
+
+```sh
+git remote -v
+git add .gitignore README.md worker webapp tests
+git diff --cached --stat
+git diff --cached --check
+git commit -m "Add Telegram-authorized Gemini assistant and local fallback"
+git push origin main
+```
+
+В Actions дождитесь **Deploy Mini App**. В GitHub Pages публикуется только webapp. Изменения JSON требуют также пересборки Worker. В @BotFather через /setmenubutton для @Sales_forOralbek_bot используйте https://oralbek007.github.io/sales-assistant/ с подписью «Открыть помощник». Запустите страницу через меню Telegram. В обычном браузере доступен локальный конструктор. Круглосуточная работа после публикации зависит от доступности сервисов и квот.
 
 ## Устройство проекта
 
@@ -68,7 +86,7 @@ python3 -m http.server 8000 --directory webapp
 
 ## Необязательный Python-бот
 
-Только обработчики команд `/start`, `/app`, `/help` требуют работающего процесса. Для них установите зависимости по инструкции выше, выполните `cp -n .env.example .env`, локально задайте BOT_TOKEN из BotFather и WEBAPP_URL с адресом Pages. В активном окружении запустите `python -m bot.main`. При остановке процесса команды перестанут отвечать, но кнопка меню продолжит открывать опубликованный сайт.
+Команды /start, /app и /help требуют отдельного процесса. Для меню и AI он не нужен. Не копируйте рабочий токен из Cloudflare на компьютер.
 
 ## Обновление библиотеки
 

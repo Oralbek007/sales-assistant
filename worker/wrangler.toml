@@ -1,0 +1,19 @@
+name = "hogwarts-sales-ai"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+[vars]
+GEMINI_MODEL = "gemini-3.1-flash-lite"
+
+[[durable_objects.bindings]]
+name = "LIMITS"
+class_name = "UserLimit"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["UserLimit"]

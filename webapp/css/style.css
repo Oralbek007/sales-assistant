@@ -316,3 +316,24 @@ dialog textarea:read-only {
 dialog .grid button {
   overflow-wrap: anywhere;
 }
+.ai-open {
+  margin-top: 12px;
+}
+.ai-summary {
+  border-left: 3px solid #d4af37;
+  padding-left: 12px;
+  font-size: 15px;
+}
+.ai-summary small {
+  color: var(--gold);
+  font-weight: 600;
+  margin-top: 8px;
+}
+dialog article h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+dialog article {
+  padding: 10px;
+  scroll-margin: 10px;
+}
