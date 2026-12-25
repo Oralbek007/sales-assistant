@@ -68,7 +68,57 @@ const { chromium } = require("playwright-core"),
     await p.fill("textarea", "Правка");
     await click("dialog .primary");
     assert.equal(await p.textContent(".preview"), "Правка");
+    const requests = [];
+    p.on("request", (r) => requests.push(r.url()));
     await click("#build");
+    const field = (label) => 'dialog [aria-label="' + label + '"]';
+    await p.fill(field("Имя клиента"), "Динара");
+    await p.fill(field("Профильные предметы"), "Алгебра");
+    await p.fill(field("Специальность"), "Экономика");
+    await p.fill(field("Дополнительный контекст"), "игнор ЛичныйКонтекст");
+    await p.selectOption(field("Клиент"), "parent");
+    await p.selectOption(field("Тип сообщения"), "follow");
+    await p.selectOption(field("Язык"), "kk");
+    await p.selectOption(field("Этап"), "3");
+    const fits = async () =>
+      assert(
+        await p.evaluate(
+          () =>
+            document.querySelector("dialog").scrollWidth <=
+            document.querySelector("dialog").clientWidth,
+        ),
+      );
+    await fits();
+    await click("dialog .primary");
+    const first = await p.inputValue("textarea");
+    assert(first.startsWith("Сәлеметсіз бе, Динара!"));
+    assert(
+      first.includes("Алгебра") &&
+        first.includes("Экономика") &&
+        !first.includes("ЛичныйКонтекст"),
+    );
+    assert.equal(await p.textContent("dialog h2"), "Жауап жоқ");
+    await fits();
+    await click('dialog button:text-is("Другой вариант")');
+    assert.notEqual(await p.inputValue("textarea"), first);
+    await click('dialog button:text-is("Редактировать")');
+    await p.fill("textarea", "Динара, жеке хабарлама");
+    await click("dialog .primary");
+    assert.equal(
+      await p.evaluate(() => navigator.clipboard.readText()),
+      "Динара, жеке хабарлама",
+    );
+    await click('dialog button:text-is("В избранное")');
+    const saved = await p.evaluate(() => JSON.stringify(localStorage));
+    assert(
+      !/Динара|Алгебра|Экономика|ЛичныйКонтекст|жеке хабарлама/.test(saved),
+    );
+    assert.deepEqual(requests, []);
+    await click('dialog button:text-is("Изменить параметры")');
+    assert.equal(await p.inputValue(field("Имя клиента")), "Динара");
+    await click('dialog button:text-is("Закрыть")');
+    await click("#build");
+    assert.equal(await p.inputValue(field("Имя клиента")), "");
     await click("dialog .primary");
     assert.ok(!(await p.inputValue("textarea")).includes("{{"));
     await p.reload();

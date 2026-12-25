@@ -297,3 +297,22 @@ output:not(:empty) {
     font-size: 17px;
   }
 }
+dialog .context {
+  min-height: 76px;
+}
+dialog label small {
+  margin: 0 0 4px 3px;
+}
+dialog label:last-child:nth-child(5) {
+  grid-column: 1/-1;
+}
+dialog button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+dialog textarea:read-only {
+  background: var(--bg);
+}
+dialog .grid button {
+  overflow-wrap: anywhere;
+}

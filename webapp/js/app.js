@@ -1,4 +1,4 @@
-import { library, fill } from "./scripts.js";
+import { library, fill, candidates, personalize } from "./scripts.js";
 import { match } from "./search.js";
 import { read, save } from "./storage.js";
 import * as telegram from "./telegram.js";
@@ -108,7 +108,7 @@ modal.oncancel = (e) => {
   e.preventDefault();
   close();
 };
-function favorite(s) {
+function favorite(s, labelled = false) {
   let b = btn(
     "",
     () => {
@@ -119,9 +119,15 @@ function favorite(s) {
       update();
       render();
     },
-    "star",
+    labelled ? "" : "star",
   );
   function update() {
+    if (labelled) {
+      b.textContent = state.fav.includes(s.id)
+        ? "Убрать из избранного"
+        : "В избранное";
+      return;
+    }
     b.textContent = state.fav.includes(s.id) ? "★" : "☆";
     b.setAttribute(
       "aria-label",
@@ -145,7 +151,7 @@ function card(s, list) {
   a.append(
     box(btn(title(s), open, "name"), favorite(s)),
     el("small", meta(s)),
-    btn(fill(s.message, company), open, "preview"),
+    btn(fill(s.message, { ...company, name: "" }), open, "preview"),
     btn("Открыть ответ →", open, "link"),
   );
   return a;
@@ -167,42 +173,27 @@ async function copy(area) {
   toast("Сообщение скопировано");
   telegram.haptic();
 }
-function detail(s, list, fields = {}) {
+function remember(s) {
   state.recent = [s.id, ...state.recent.filter((id) => id !== s.id)].slice(
     0,
     8,
   );
   save(state);
+}
+function detail(s, list) {
+  remember(s);
   let variant = list.filter((x) => x.category === s.category);
   if (variant.length < 2)
     variant = list.filter(
       (x) => x.type === s.type && x.language === s.language,
     );
-  let raw = fill(s.message, { ...company, ...fields });
-  let prefix = [
-    fields.name && !s.message.includes("{{name}}")
-      ? (s.language === "ru" ? "Здравствуйте, " : "Сәлеметсіз бе, ") +
-        fields.name +
-        "!"
-      : "",
-    fields.subject && !s.message.includes("{{subject}}")
-      ? (s.language === "ru" ? "По предметам" : "Пәндер") +
-        " — " +
-        fields.subject +
-        "."
-      : "",
-  ].filter(Boolean);
-  let original = fill([...prefix, raw].join(" "), {}),
+  let original = fill(s.message, { ...company, name: "" }),
     area = input("Текст ответа", original, "textarea");
   let actions = box(btn("Сбросить", () => (area.value = original)));
   if (variant.length > 1)
     actions.append(
       btn("Другой ответ", () =>
-        detail(
-          variant[(variant.indexOf(s) + 1) % variant.length],
-          list,
-          fields,
-        ),
+        detail(variant[(variant.indexOf(s) + 1) % variant.length], list),
       ),
     );
   show(
@@ -238,76 +229,171 @@ function controls(f, update, keys = Object.keys(opts)) {
   return wrap;
 }
 function builder() {
-  let name = input("Имя клиента"),
-    subject = input("Профильные предметы"),
-    f = { language: state.lang, type: "obj" },
-    status = el("p"),
-    slot = el("div");
-  let fields = controls(f, (k) => {
-    if (k === "stage" && f.stage) f.type = "follow";
-    if (k === "type" && f.type === "obj") f.stage = "";
-    if (["stage", "type"].includes(k)) {
-      f.category = "";
-      fields.querySelector("select").value = f.type;
-      fields.querySelector("select:last-child").value = f.stage || "";
-      categories();
-    }
-    count();
-  });
-  let results = () => {
-    let matches = all().filter((s) => match(s, "", f));
-    if (!matches.length && ["student", "parent"].includes(f.audience))
-      return all().filter((s) => match(s, "", { ...f, audience: "all" }));
-    return matches;
+  const f = {
+    type: "obj",
+    language: state.lang || "ru",
+    audience: "student",
+    tone: "",
+    stage: "",
+    category: "",
   };
-  function count() {
-    status.textContent = results().length
-      ? "Подходит вариантов — " +
-        results().length +
-        (f.audience && results()[0].audience !== f.audience
-          ? " (универсальные)"
-          : "")
-      : "Нет совпадений. Снимите часть фильтров.";
+  function temporary(label, tag = "input") {
+    const e = input(label, "", tag);
+    e.autocomplete = "off";
+    e.spellcheck = false;
+    return e;
+  }
+  const name = temporary("Имя клиента"),
+    subject = temporary("Профильные предметы"),
+    specialty = temporary("Специальность"),
+    context = temporary("Дополнительный контекст", "textarea");
+  context.className = "context";
+  const status = el("small"),
+    grid = el("div", "", "grid"),
+    slot = el("div");
+  status.setAttribute("aria-live", "polite");
+  const find = () => candidates(items.concat(state.custom), f, context.value);
+  const submit = btn("Подобрать сообщение", () => result(find(), 0), "primary");
+  function update() {
+    const list = find();
+    submit.disabled = !list.length;
+    status.textContent = list.length
+      ? list[0].title.ru +
+        " · " +
+        list.length +
+        " " +
+        (list[0].audience === "all"
+          ? "(универсальный шаблон)"
+          : "(для клиента)")
+      : "Нет совпадений. Выберите ситуацию вручную или измените стиль и этап.";
   }
   function categories() {
-    slot.replaceChildren(
-      select(
-        "category",
-        f.category,
-        (v) => {
-          f.category = v;
-          count();
-        },
-        Object.fromEntries(
-          all()
-            .filter((s) => !f.type || s.type === f.type)
-            .map((s) => [s.category, s.title.ru]),
-        ),
+    const choices = Object.fromEntries(
+      all()
+        .filter(
+          (s) => s.type === f.type && (!f.stage || String(s.stage) === f.stage),
+        )
+        .map((s) => [s.category, s.title.ru]),
+    );
+    if (!choices[f.category]) f.category = "";
+    const category = select(
+      "category",
+      f.category,
+      (v) => {
+        f.category = v;
+        update();
+      },
+      choices,
+    );
+    category.options[0].text = "Автоподбор по контексту";
+    slot.replaceChildren(labelled("category", category));
+  }
+  function labelled(key, control) {
+    const label = el("label");
+    label.append(el("small", titles[key]), control);
+    return label;
+  }
+  for (const key of ["audience", "language", "type", "tone", "stage"]) {
+    const choices =
+      key === "audience"
+        ? { student: "Ученик", parent: "Родитель" }
+        : opts[key];
+    const control = select(
+      key,
+      f[key],
+      (v) => {
+        f[key] = v;
+        if (key === "type") {
+          f.stage = "";
+          f.category = "";
+          grid.querySelector('[aria-label="Этап"]').value = "";
+        }
+        if (key === "stage" || key === "type") {
+          categories();
+          stageVisibility();
+        }
+        update();
+      },
+      choices,
+      ["tone", "stage"].includes(key),
+    );
+    if (key === "tone") control.options[0].text = "Любой стиль";
+    if (key === "stage") control.options[0].text = "Любой этап";
+    grid.append(labelled(key, control));
+  }
+  function stageVisibility() {
+    grid.lastElementChild.hidden = f.type !== "follow";
+  }
+  function form() {
+    stageVisibility();
+    categories();
+    update();
+    show(
+      "Конструктор",
+      name,
+      grid,
+      slot,
+      subject,
+      specialty,
+      context,
+      el(
+        "small",
+        "Имя, предметы, специальность и контекст можно пропустить. Контекст учитывается по ключевым словам, например «цена» или «игнор». Приоритет у выбранной ситуации.",
       ),
+      status,
+      submit,
     );
   }
-  categories();
-  count();
-  show(
-    "Конструктор",
-    name,
-    subject,
-    fields,
-    slot,
-    status,
-    btn(
-      "Составить сообщение",
-      () => {
-        let a = results();
-        if (a.length)
-          detail(a[0], a, {
-            name: name.value.trim(),
-            subject: subject.value.trim(),
-          });
+  function result(list, i) {
+    const s = list[i];
+    if (!s) return;
+    const original = personalize(
+      s,
+      {
+        ...f,
+        name: name.value,
+        subject: subject.value,
+        specialty: specialty.value,
       },
-      "primary",
-    ),
-  );
+      company,
+      i,
+    );
+    const area = temporary("Текст ответа", "textarea");
+    area.value = original;
+    area.readOnly = true;
+    const edit = btn("Редактировать", () => {
+      area.readOnly = false;
+      area.focus();
+      area.setSelectionRange(area.value.length, area.value.length);
+    });
+    const actions = el("div", "", "grid");
+    const next = btn("Другой вариант", () =>
+      result(list, (i + 1) % list.length),
+    );
+    next.disabled = list.length < 2;
+    actions.append(
+      next,
+      edit,
+      favorite(s, true),
+      btn("Сбросить", () => {
+        area.value = original;
+        area.readOnly = true;
+      }),
+    );
+    remember(s);
+    show(
+      title(s),
+      el("small", meta(s) + " · " + (i + 1) + " из " + list.length),
+      area,
+      btn("Копировать", () => copy(area), "primary"),
+      actions,
+      el("small", "В избранном и истории остаётся только исходный шаблон."),
+      btn("Изменить параметры", form),
+    );
+    render();
+  }
+  context.oninput = update;
+  form();
 }
 function custom(s) {
   let name = input("Название", s?.title.ru),
