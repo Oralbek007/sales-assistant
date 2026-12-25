@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "f_0_0",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Что из нашей беседы оказалось самым полезным?"
+  },
+  {
+    "id": "f_0_1",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Собрать итоги разговора в три пункта?"
+  },
+  {
+    "id": "f_0_2",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "С чего тебе хотелось бы начать первую неделю?"
+  },
+  {
+    "id": "f_0_3",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Какой вопрос остался у ребёнка после консультации?"
+  },
+  {
+    "id": "f_0_4",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Сверим цель по баллам и доступное время?"
+  },
+  {
+    "id": "f_0_5",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Что разобрать подробнее — план или формат?"
+  },
+  {
+    "id": "f_0_6",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Кеңестен кейін қандай сұрақ қалды?"
+  },
+  {
+    "id": "f_0_7",
+    "category": "follow_0",
+    "title": {
+      "ru": "После консультации",
+      "kk": "Кеңестен кейін"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Әңгімемізді қысқаша қорытындылап жіберейін бе?"
+  },
+  {
+    "id": "f_1_0",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Как сейчас идёт подготовка к ЕНТ?"
+  },
+  {
+    "id": "f_1_1",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Возможно, сообщение потерялось среди чатов 🙂 Прислать короткую версию?"
+  },
+  {
+    "id": "f_1_2",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Ты уже начал заниматься или ещё ищешь свой ритм?"
+  },
+  {
+    "id": "f_1_3",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Удалось обсудить с ребёнком удобное время для занятий?"
+  },
+  {
+    "id": "f_1_4",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Если планы поменялись, можем взять паузу. Как вам удобнее?"
+  },
+  {
+    "id": "f_1_5",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Что мешает начать — время, цена или выбор предметов? Можно одним словом."
+  },
+  {
+    "id": "f_1_6",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "ҰБТ-ға дайындығыңыз қалай жүріп жатыр?"
+  },
+  {
+    "id": "f_1_7",
+    "category": "follow_1",
+    "title": {
+      "ru": "Клиент не отвечает",
+      "kk": "Жауап жоқ"
+    },
+    "keywords": [
+      "игнор",
+      "пропал"
+    ],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Қазір жазысқан ыңғайлы ма, әлде кейін сөйлесейік пе?"
+  },
+  {
+    "id": "f_2_0",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "В прошлом сообщении много деталей. Выделить главное?"
+  },
+  {
+    "id": "f_2_1",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Что удобнее получить — список или короткое пояснение?"
+  },
+  {
+    "id": "f_2_2",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Есть пункт, который хочется разобрать на примере?"
+  },
+  {
+    "id": "f_2_3",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Какие детали важны для семейного обсуждения?"
+  },
+  {
+    "id": "f_2_4",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Могу отдельно пояснить один пункт. Какой выбрать?"
+  },
+  {
+    "id": "f_2_5",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Оставить информацию у вас или вернуться к ней позже?"
+  },
+  {
+    "id": "f_2_6",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Қай тұсын нақтылап берейін?"
+  },
+  {
+    "id": "f_2_7",
+    "category": "follow_2",
+    "title": {
+      "ru": "Прочитано без ответа",
+      "kk": "Хабарлама оқылды"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Негізгі ойды бір сөйлеммен жазайын ба?"
+  },
+  {
+    "id": "f_3_0",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Что вы хотели бы видеть в программе за эту сумму?"
+  },
+  {
+    "id": "f_3_1",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Сравним стоимость за час практики?"
+  },
+  {
+    "id": "f_3_2",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "За что тебе важнее платить — объяснения или проверку работ?"
+  },
+  {
+    "id": "f_3_3",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Вам удобнее оценить расходы за месяц или за весь период?"
+  },
+  {
+    "id": "f_3_4",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Для сравнения полезно учесть дополнительные расходы. Составить список?"
+  },
+  {
+    "id": "f_3_5",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Что обсудим первым — бюджет или объём занятий?"
+  },
+  {
+    "id": "f_3_6",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Бағаны ай сайын есептеген ыңғайлы ма?"
+  },
+  {
+    "id": "f_3_7",
+    "category": "follow_3",
+    "title": {
+      "ru": "После обсуждения цены",
+      "kk": "Баға туралы"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Осы бағаға қандай қызмет күтесіз?"
+  },
+  {
+    "id": "f_4_0",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Какой предмет забирает больше времени?"
+  },
+  {
+    "id": "f_4_1",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Если начать с самой трудной темы, что выберете?"
+  },
+  {
+    "id": "f_4_2",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "На каком задании ты чаще всего застреваешь?"
+  },
+  {
+    "id": "f_4_3",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Какая дисциплина сейчас вызывает у ребёнка больше вопросов?"
+  },
+  {
+    "id": "f_4_4",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Предлагаю сравнить ошибки по двум предметам. С какого начнём?"
+  },
+  {
+    "id": "f_4_5",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "На пробном было сложнее вспомнить теорию или применить её?"
+  },
+  {
+    "id": "f_4_6",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Қай тақырыпқа көбірек уақыт кетеді?"
+  },
+  {
+    "id": "f_4_7",
+    "category": "follow_4",
+    "title": {
+      "ru": "Профильные предметы",
+      "kk": "Бейіндік пәндер"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Екі пәннің қайсысынан бастағыңыз келеді?"
+  },
+  {
+    "id": "f_5_0",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Отправить краткую памятку для семьи?"
+  },
+  {
+    "id": "f_5_1",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Какой аргумент родителям хотелось бы проверить?"
+  },
+  {
+    "id": "f_5_2",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Тебе помочь объяснить дома, зачем нужен курс?"
+  },
+  {
+    "id": "f_5_3",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Какие цели ребёнка вы хотели бы учесть при выборе?"
+  },
+  {
+    "id": "f_5_4",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Можно вместе обсудить нагрузку. Когда семье удобно?"
+  },
+  {
+    "id": "f_5_5",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Что важнее уточнить дома — график или расходы?"
+  },
+  {
+    "id": "f_5_6",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Ата-анаңызға қандай ақпарат қажет?"
+  },
+  {
+    "id": "f_5_7",
+    "category": "follow_5",
+    "title": {
+      "ru": "Разговор с родителями",
+      "kk": "Ата-анамен әңгіме"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Отбасыңызбен бірге талқылауға уақыт табылды ма?"
+  },
+  {
+    "id": "f_6_0",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Что понравилось в других вариантах?"
+  },
+  {
+    "id": "f_6_1",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Сравним, сколько времени остаётся на самостоятельную практику?"
+  },
+  {
+    "id": "f_6_2",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Где тебе проще задавать вопросы преподавателю?"
+  },
+  {
+    "id": "f_6_3",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "По каким признакам вы оцениваете качество занятий для ребёнка?"
+  },
+  {
+    "id": "f_6_4",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Хотите список вопросов для проверки отзывов о курсах?"
+  },
+  {
+    "id": "f_6_5",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Какой критерий уже помог отсеять часть вариантов?"
+  },
+  {
+    "id": "f_6_6",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Қандай айырмашылық байқадыңыз?"
+  },
+  {
+    "id": "f_6_7",
+    "category": "follow_6",
+    "title": {
+      "ru": "Сравнение курсов",
+      "kk": "Курстарды салыстыру"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Курстарды бірдей өлшеммен салыстырайық па?"
+  },
+  {
+    "id": "f_7_0",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Какую тему было бы полезно повторить до старта?"
+  },
+  {
+    "id": "f_7_1",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Вернуться к бюджету в другой день или оставить инициативу вам?"
+  },
+  {
+    "id": "f_7_2",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Хочешь пока наметить план самостоятельной работы?"
+  },
+  {
+    "id": "f_7_3",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Удобно ли семье обсудить расходы позже?"
+  },
+  {
+    "id": "f_7_4",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "До решения по оплате можно оценить нагрузку. Помочь с расчётом?"
+  },
+  {
+    "id": "f_7_5",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Что сейчас полезнее — пауза или материалы для повторения?"
+  },
+  {
+    "id": "f_7_6",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Әзірге қай тақырыпты қайталағыңыз келеді?"
+  },
+  {
+    "id": "f_7_7",
+    "category": "follow_7",
+    "title": {
+      "ru": "Ожидание зарплаты",
+      "kk": "Жалақыны күту"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Қаржы жағын кейін талқылайық па?"
+  },
+  {
+    "id": "f_8_0",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Какой месяц вы рассматриваете для старта?"
+  },
+  {
+    "id": "f_8_1",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Что должно освободиться в графике?"
+  },
+  {
+    "id": "f_8_2",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Хочешь выбрать одну тему на время до старта?"
+  },
+  {
+    "id": "f_8_3",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Когда у ребёнка снизится нагрузка в школе?"
+  },
+  {
+    "id": "f_8_4",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Посчитаем, сколько недель останется на подготовку?"
+  },
+  {
+    "id": "f_8_5",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Нужно ли напомнить о вашем плане ближе к выбранной дате?"
+  },
+  {
+    "id": "f_8_6",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Оқуды қай айда бастауды жоспарлап отырсыз?"
+  },
+  {
+    "id": "f_8_7",
+    "category": "follow_8",
+    "title": {
+      "ru": "Отложенный старт",
+      "kk": "Кейін бастау"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Сол уақытқа дейін шағын жоспар құрайық па?"
+  },
+  {
+    "id": "f_9_0",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Мы раньше обсуждали ЕНТ. Что изменилось с тех пор?"
+  },
+  {
+    "id": "f_9_1",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Какой способ подготовки вы в итоге попробовали?"
+  },
+  {
+    "id": "f_9_2",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Как у тебя сейчас с пробными тестами?"
+  },
+  {
+    "id": "f_9_3",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Изменились ли планы ребёнка по поступлению?"
+  },
+  {
+    "id": "f_9_4",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Если цель изменилась, можем пересмотреть план. С чего начать?"
+  },
+  {
+    "id": "f_9_5",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Вы уже выбрали направление или ещё присматриваетесь?"
+  },
+  {
+    "id": "f_9_6",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Бұрын ҰБТ жайлы сөйлескен едік. Жоспарыңыз өзгерді ме?"
+  },
+  {
+    "id": "f_9_7",
+    "category": "follow_9",
+    "title": {
+      "ru": "Возвращение к диалогу",
+      "kk": "Қайта байланысу"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Қазір қалай дайындалып жүрсіз?"
+  },
+  {
+    "id": "f_10_0",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Какой балл стал бы для вас хорошим результатом?"
+  },
+  {
+    "id": "f_10_1",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Что сейчас сложнее всего в подготовке?"
+  },
+  {
+    "id": "f_10_2",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Какой предмет ты откладываешь на потом? 🙂"
+  },
+  {
+    "id": "f_10_3",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Как ребёнку удобнее заниматься после школы?"
+  },
+  {
+    "id": "f_10_4",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Начнём с оценки текущего уровня или с постановки цели?"
+  },
+  {
+    "id": "f_10_5",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Выберите цифру. 1 — нужен план, 2 — хочу сравнить форматы, 3 — есть свой вопрос."
+  },
+  {
+    "id": "f_10_6",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "ҰБТ-дан қанша балл жинағыңыз келеді?"
+  },
+  {
+    "id": "f_10_7",
+    "category": "follow_10",
+    "title": {
+      "ru": "Первое касание",
+      "kk": "Алғашқы хабарлама"
+    },
+    "keywords": [],
+    "stage": 1,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Дайындықты неден бастағыңыз келеді?"
+  },
+  {
+    "id": "f_11_0",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Получилось выделить время на пробный вариант?"
+  },
+  {
+    "id": "f_11_1",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Есть простой способ найти слабые темы — сгруппировать ошибки. Показать пример?"
+  },
+  {
+    "id": "f_11_2",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Хочешь разобрать, куда уходит время на тесте?"
+  },
+  {
+    "id": "f_11_3",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Ребёнку проще учиться по плану или в свободном темпе?"
+  },
+  {
+    "id": "f_11_4",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Если вести дневник ошибок, с какого предмета начнём?"
+  },
+  {
+    "id": "f_11_5",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Что выбрать для следующего шага — повторение или практику?"
+  },
+  {
+    "id": "f_11_6",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Сынақ тестін тапсырып көрдіңіз бе?"
+  },
+  {
+    "id": "f_11_7",
+    "category": "follow_11",
+    "title": {
+      "ru": "Второе касание",
+      "kk": "Екінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 2,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Қателерді тақырып бойынша топтастырып көрейік пе?"
+  },
+  {
+    "id": "f_12_0",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "feedback",
+    "message": "Что из предложенного подошло, а что стоит изменить?"
+  },
+  {
+    "id": "f_12_1",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "curiosity",
+    "message": "Какая деталь всё ещё вызывает сомнения?"
+  },
+  {
+    "id": "f_12_2",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "personal",
+    "message": "Тебе полезнее совет по одной теме или перерыв в переписке?"
+  },
+  {
+    "id": "f_12_3",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "family",
+    "message": "Остались ли у семьи вопросы по нагрузке?"
+  },
+  {
+    "id": "f_12_4",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "goal",
+    "message": "Какой пункт плана кажется трудным для выполнения?"
+  },
+  {
+    "id": "f_12_5",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "choice",
+    "message": "Продолжим обсуждение или пока остановимся?"
+  },
+  {
+    "id": "f_12_6",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "conversation",
+    "message": "Ұсыныстың қай тұсын өзгертер едіңіз?"
+  },
+  {
+    "id": "f_12_7",
+    "category": "follow_12",
+    "title": {
+      "ru": "Третье касание",
+      "kk": "Үшінші хабарлама"
+    },
+    "keywords": [],
+    "stage": 3,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "conversation",
+    "message": "Әңгімемізді осы жерден тоқтата тұрайық па?"
+  },
+  {
+    "id": "f_13_0",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "ru",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "closure",
+    "message": "Спасибо за разговор! Больше писать не буду. Удачи на ЕНТ!"
+  },
+  {
+    "id": "f_13_1",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "ru",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "closure",
+    "message": "Оставлю выбор за вами. Если понадобится помощь, можно написать сюда."
+  },
+  {
+    "id": "f_13_2",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "ru",
+    "audience": "student",
+    "tone": "friendly",
+    "strategy": "closure",
+    "message": "Желаю тебе спокойной подготовки! На этом закончу переписку."
+  },
+  {
+    "id": "f_13_3",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "ru",
+    "audience": "parent",
+    "tone": "business",
+    "strategy": "closure",
+    "message": "Спасибо за ваше время. Желаю ребёнку уверенности на экзамене!"
+  },
+  {
+    "id": "f_13_4",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "ru",
+    "audience": "all",
+    "tone": "expert",
+    "strategy": "closure",
+    "message": "Закрою обсуждение курса. Возобновим его только по вашей инициативе."
+  },
+  {
+    "id": "f_13_5",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "ru",
+    "audience": "all",
+    "tone": "reasoned",
+    "strategy": "closure",
+    "message": "Пусть подготовка идёт в комфортном темпе. Больше не отвлекаю."
+  },
+  {
+    "id": "f_13_6",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "kk",
+    "audience": "all",
+    "tone": "short",
+    "strategy": "closure",
+    "message": "Уақытыңызға рақмет! ҰБТ-да сәттілік тілеймін."
+  },
+  {
+    "id": "f_13_7",
+    "category": "follow_13",
+    "title": {
+      "ru": "Финальное касание",
+      "kk": "Соңғы хабарлама"
+    },
+    "keywords": [],
+    "stage": 4,
+    "language": "kk",
+    "audience": "all",
+    "tone": "friendly",
+    "strategy": "closure",
+    "message": "Әңгімемізді осымен аяқтаймын. Сұрақ туындаса, өзіңіз жаза аласыз."
+  }
+]
