@@ -36,6 +36,7 @@ export function aiAssistant({
   copy,
   builder,
   bookmark,
+  staticReply,
 }) {
   const params = {
     audience: "student",
@@ -67,7 +68,25 @@ export function aiAssistant({
   const status = el("small");
   status.setAttribute("role", "status");
   const submit = btn("Сгенерировать", generate, "primary");
-  const fallback = () => btn("Открыть конструктор", builder);
+  let dialogue = null,
+    action,
+    continuing = false;
+  const shown = new Set();
+  const fallback = () =>
+    btn("Подходящий шаблон", () =>
+      staticReply(params, message.value + " " + context.value, dialogue),
+    );
+  const revisions = el("div", "", "grid");
+  function revise(kind, tone, language) {
+    action = kind;
+    if (tone) params.tone = tone;
+    if (language) params.language = language;
+    Object.keys(params).forEach(
+      (key, i) => (grid.children[i].value = params[key]),
+    );
+    form();
+    generate();
+  }
   function form() {
     status.textContent = "";
     show(
@@ -83,6 +102,7 @@ export function aiAssistant({
       status,
       submit,
       fallback(),
+      btn("Открыть конструктор", builder),
     );
   }
   async function generate() {
@@ -94,6 +114,7 @@ export function aiAssistant({
     const client = name.value.trim();
     const data = {
       ...params,
+      ...(dialogue ? { dialogue, action } : {}),
       message: redact(message.value, client),
       context: redact(context.value, client),
     };
@@ -151,14 +172,43 @@ export function aiAssistant({
     }
   }
   function display(result, client) {
+    const keys = result.responses.map((r) =>
+      r.toLowerCase().replace(/[^\p{L}]/gu, ""),
+    );
+    if (action === "regenerate" && keys.some((k) => shown.has(k))) {
+      dialogue = result.dialogue || dialogue;
+      status.textContent =
+        "Часть ответов уже была показана. Попробуйте другие варианты или выберите шаблон.";
+      return;
+    }
+    keys.forEach((k) => shown.add(k));
+    dialogue = result.dialogue || null;
+    const closed = dialogue?.stage === 7;
     const summary = el("div", "", "ai-summary");
     for (const [label, value] of [
       ["Возражение", result.objection],
-      ["Возможная мотивация", result.motivation],
+      ["Этап обработки", result.stage],
+      ["Подтверждённая причина", result.confirmedCause],
+      ["Техника", result.recommendedTechnique],
       ["Стратегия", result.strategy],
       ["Следующий шаг", result.nextStep],
     ]) {
-      summary.append(el("small", label), el("div", value));
+      if (value) summary.append(el("small", label), el("div", value));
+    }
+    const analysis = el("details");
+    analysis.append(el("summary", "Разбор и подсказки менеджеру"));
+    for (const [label, value] of [
+      ["Мотивация", result.motivation],
+      ["Возможные скрытые причины", result.possibleCauses],
+      ["Уточняющие вопросы", result.clarifyingQuestions],
+      ["Совет менеджеру", result.managerTip],
+      ["Чего не следует говорить", result.avoid],
+    ]) {
+      if (!value?.length) continue;
+      analysis.append(
+        el("small", label),
+        ...(Array.isArray(value) ? value : [value]).map((v) => el("div", v)),
+      );
     }
     const greeting = {
       kk: { parent: "Сәлеметсіз бе", student: "Сәлем" },
@@ -168,7 +218,10 @@ export function aiAssistant({
       const card = el("article");
       const area = field("Ответ " + (i + 1), 1800);
       area.readOnly = true;
-      area.value = greeting + (client ? ", " + client : "") + "! " + raw;
+      area.value =
+        continuing || closed
+          ? raw
+          : greeting + (client ? ", " + client : "") + "! " + raw;
       const actions = el("div", "", "grid");
       actions.append(
         btn("Копировать", () => copy(area), "primary"),
@@ -186,16 +239,44 @@ export function aiAssistant({
       cards[i].scrollIntoView({ block: "start" });
       cards[i].querySelector("textarea").focus({ preventScroll: true });
     }
+    revisions.replaceChildren(
+      btn("Другие варианты", () => revise("regenerate")),
+      btn("Сделать короче", () => revise("revise", "short")),
+      btn("Больше аргументов", () => revise("revise", "reasoned")),
+      btn(params.language === "ru" ? "Қазақша" : "Русский", () =>
+        revise("revise", null, params.language === "ru" ? "kk" : "ru"),
+      ),
+      select("tone", params.tone, (v) => revise("revise", v), opts.tone, false),
+      btn("Продолжить диалог", () => {
+        continuing = true;
+        action = "continue";
+        message.value = "";
+        context.value = "";
+        form();
+        message.focus();
+      }),
+    );
     show(
       "AI-помощник",
       summary,
+      analysis,
+      ...(closed
+        ? [el("p", "При запрете на контакт ничего не отправляйте.")]
+        : [revisions]),
       el(
         "small",
         "Проверьте текст перед отправкой. В избранное попадёт исходный ответ без имени и правок.",
       ),
       ...cards,
-      btn("Изменить запрос", form),
+      btn("Изменить запрос", () => {
+        dialogue = null;
+        shown.clear();
+        continuing = false;
+        action = undefined;
+        form();
+      }),
       fallback(),
+      btn("Открыть конструктор", builder),
     );
   }
   form();

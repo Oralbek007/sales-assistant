@@ -1,6 +1,6 @@
 import { authenticate } from "./auth.js";
 import { readInput, parseResult, responseSchema } from "./validation.js";
-import { prompt, system } from "./prompts.js";
+import { prompt, system, finish, goodbye } from "./prompts.js";
 
 const origin = "https://oralbek007.github.io";
 const cors = {
@@ -38,6 +38,8 @@ export class UserLimit {
 }
 
 async function generate(input, env) {
+  const plan = prompt(input);
+  if (plan.stop) return reply(goodbye(plan));
   const model = env.GEMINI_MODEL;
   if (
     !env.GEMINI_API_KEY ||
@@ -61,9 +63,7 @@ async function generate(input, env) {
         },
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: system }] },
-          contents: [
-            { role: "user", parts: [{ text: JSON.stringify(prompt(input)) }] },
-          ],
+          contents: [{ role: "user", parts: [{ text: JSON.stringify(plan) }] }],
           generationConfig: {
             responseMimeType: "application/json",
             responseJsonSchema: responseSchema,
@@ -78,7 +78,7 @@ async function generate(input, env) {
       return fail("configuration", 503);
     if (!upstream.ok) return fail("upstream", 502);
     try {
-      return reply(parseResult(await upstream.json()));
+      return reply(finish(parseResult(await upstream.json()), plan));
     } catch {
       return fail("invalid_response", 502);
     }

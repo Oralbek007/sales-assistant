@@ -70,6 +70,7 @@ export function candidates(items, filters, context = "") {
 }
 
 export function personalize(s, fields, company = {}, index = 0) {
+  if (s.closed) return s.message;
   const kk = s.language === "kk",
     student = fields.audience === "student";
   const clean = (v) =>
@@ -110,7 +111,11 @@ export function personalize(s, fields, company = {}, index = 0) {
     .join(" ");
   const intro = fill(greeting + (name ? ", {{name}}" : "") + "!", { name });
   const parts = [intro];
-  if (s.tone === "friendly" && !/\p{Extended_Pictographic}/u.test(template))
+  if (
+    index % 2 === 0 &&
+    s.tone === "friendly" &&
+    !/\p{Extended_Pictographic}/u.test(template)
+  )
     parts.push(s.stage == 4 ? "🌿" : ["👋", "📚", "💬"][index % 3]);
   if (s.stage != 4) {
     if (subject && !complete.includes("{{subject}}"))

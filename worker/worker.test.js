@@ -189,3 +189,106 @@ test("workerd + SQLite: concurrent requests, privacy, isolation and restart", as
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+import { prompt, validState, goodbye, finish } from "./src/prompts.js";
+import { classify } from "../webapp/js/dialogue.js";
+import catalog from "../webapp/data/objections.json" with { type: "json" };
+const analyze = (message, other = {}) =>
+  prompt({ ...body, message, context: "", ...other });
+for (const [phrase, n] of [
+  ["Дороговато", 1],
+  ["дорго", 1],
+  ["цена кусается", 1],
+  ["не потянем", 2],
+  ["Нет денег", 2],
+  ["Я подумаю", 6],
+  ["позже напишу", 6],
+  ["пока не знаю", 6],
+  ["Начну позже", 11],
+  ["Нет времени", 17],
+  ["Не хочу готовиться", 41],
+  ["қымбат", 1],
+  ["ақшамыз жетпейді", 2],
+  ["ойланып көрейін", 6],
+  ["Не звоните", 57],
+  ["Хочу офлайн", 48],
+  ["у других дешевле", 3],
+  ["нет желания", 41],
+])
+  test("classification: " + phrase, () =>
+    assert.equal(analyze(phrase).state.category, "obj_" + n),
+  );
+test("mixed signals, denial and audience", () => {
+  assert.deepEqual(classify("Дорого и нет времени", catalog).sort(), [
+    "obj_1",
+    "obj_17",
+  ]);
+  assert(!classify("Цена устраивает", catalog).includes("obj_1"));
+  const a = analyze("Дорого"),
+    b = analyze("Дорого", { audience: "parent" });
+  assert.notEqual(a.focus, b.focus);
+  assert.notDeepEqual(a.examples, b.examples);
+  assert.equal(a.confirmedCause, null);
+  assert.notEqual(analyze("Нет денег").confirmedCause, null);
+});
+test("dialogue advances without sending history and rotates angles", () => {
+  const a = analyze("Дорого");
+  const b = analyze("Не понимаю, почему такая цена", {
+    dialogue: a.state,
+    action: "continue",
+  });
+  assert.equal(b.state.cause, "value");
+  assert.equal(b.question, null);
+  const c = analyze("У других дешевле", {
+    dialogue: b.state,
+    action: "continue",
+  });
+  assert.equal(c.state.cause, "compare");
+  const d = analyze("Мне нужно подумать", {
+    dialogue: c.state,
+    action: "continue",
+  });
+  assert.equal(d.state.category, "obj_6");
+  assert.equal(d.state.cause, null);
+  const e = analyze("Дорого", { dialogue: a.state, action: "regenerate" });
+  assert(!e.techniques.some((x) => a.techniques.includes(x)));
+  assert.equal(validState({ ...e.state, raw: "test" }), false);
+  assert.equal(validState({ ...e.state, used: ["private"] }), false);
+  assert.doesNotMatch(
+    JSON.stringify(
+      analyze("Айжан +77001234567 дорого", {
+        context: "Родители t.me/Private Тайна",
+      }),
+    ),
+    /Айжан|77001234567|Private|Тайна/,
+  );
+  assert.equal(finish(result, a).responses.length, 3);
+});
+test("final refusal takes priority over objections and follow-ups", () => {
+  for (const msg of [
+    "Дорого, больше не пишите",
+    "Маған жазбаңыз",
+    "Мне неинтересно",
+    "Не хочу продолжать разговор",
+  ]) {
+    const p = analyze(msg, { type: "follow" });
+    assert(p.stop);
+    assert.equal(p.state.stage, 7);
+    assert(goodbye(p).responses.every((v) => !v.includes("?")));
+  }
+});
+test("unverified claims and repeated alternatives rejected", () => {
+  for (const bad of [
+    "Предоставим скидку",
+    "Вы точно поступите на грант",
+    "У нас 91% поступивших",
+    "Гарантируем грант",
+    "Сравним!",
+    "Согласен, сравним?",
+  ])
+    assert.throws(() =>
+      parseResult(
+        payload({ ...result, responses: [bad, "Какой бюджет?", "Сравним?"] }),
+      ),
+    );
+});

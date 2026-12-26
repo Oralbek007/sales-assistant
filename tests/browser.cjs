@@ -57,7 +57,10 @@ const { chromium } = require("playwright-core"),
     await p.fill("input", "ЦЕНА");
     await p.selectOption('[aria-label="Язык"]', "kk");
     await p.selectOption('[aria-label="Стиль"]', "short");
-    assert.equal(await p.locator("article").count(), 1);
+    assert.deepEqual(await p.locator("article .name").allTextContents(), [
+      "Қымбат",
+      "Курс өз бағасына тұра ма",
+    ]);
     assert.equal(
       await p.evaluate(() => document.documentElement.scrollWidth),
       320,
@@ -164,11 +167,13 @@ const { chromium } = require("playwright-core"),
     await p.evaluate(() => (window.Telegram.WebApp.initData = "synthetic"));
     const api =
       "https://hogwarts-sales-ai.oralbekzainullin-07.workers.dev/api/generate";
+    const calls = [];
     let limited = true;
     await p.route(api, async (route) => {
       const req = route.request();
       assert.equal(req.headers()["x-telegram-init-data"], "synthetic");
       assert(!/ТестИмя|77777777/.test(req.postData()));
+      calls.push(req.postDataJSON());
       await route.fulfill({
         status: limited ? 429 : 200,
         headers: {
@@ -177,6 +182,16 @@ const { chromium } = require("playwright-core"),
         json: limited
           ? { error: "quota" }
           : {
+              dialogue: {
+                category: "obj_1",
+                cause: null,
+                used: [0, 1, 2],
+                stage: 2,
+                round: 1,
+              },
+              stage: "Выявление причины",
+              managerTip: "Выслушайте",
+              possibleCauses: ["Бюджет", "Ценность"],
               objection: "Стоимость",
               motivation: "Бюджет",
               strategy: "Уточнить",
@@ -218,6 +233,28 @@ const { chromium } = require("playwright-core"),
       store.includes("Сравним расходы?") &&
         !/ЛичнаяПравка|ТестИмя|77777777/.test(store),
     );
+    await click('dialog :text("Продолжить диалог")');
+    assert.equal(await p.inputValue(field("Сообщение клиента")), "");
+    await p.fill(field("Сообщение клиента"), "Дело в деньгах");
+    await click("dialog .primary");
+    await p.waitForSelector("dialog article");
+    assert.equal(calls.at(-1).dialogue.category, "obj_1");
+    assert.equal(calls.at(-1).action, "continue");
+    assert(!JSON.stringify(calls.at(-1)).includes("дорого"));
+    assert(!/ТестИмя/.test(await p.inputValue(field("Ответ 1"))));
+    await click('dialog :text("Сделать короче")');
+    await p.waitForSelector("dialog article");
+    assert.equal(calls.at(-1).tone, "short");
+    await click('dialog :text("Закрыть")');
+    await click('button:text-is("Превентивная обработка")');
+    assert.equal(await p.locator(".preventive button").count(), 9);
+    await click(".preventive button");
+    await fits();
+    await click('dialog :text("Закрыть")');
+    await click(".ai-open");
+    await p.fill(field("Сообщение клиента"), "Дороговато");
+    await click('dialog :text("Подходящий шаблон")');
+    assert.equal(await p.textContent("dialog h2"), "Дорого");
     await click('dialog :text("Закрыть")');
     await click("nav button:nth-child(3)");
     await p.selectOption('[aria-label="Этап"]', "4");

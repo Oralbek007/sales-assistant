@@ -337,3 +337,14 @@ dialog article {
   padding: 10px;
   scroll-margin: 10px;
 }
+.preventive {
+  display: grid;
+  gap: 6px;
+}
+.preventive button {
+  text-align: left;
+}
+dialog details small {
+  margin-top: 10px;
+  color: var(--gold);
+}

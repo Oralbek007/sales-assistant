@@ -2601,5 +2601,2380 @@
     "tone": "friendly",
     "strategy": "feedback",
     "message": "Есть ли в прежнем плане что-то, что вам по-прежнему подходит?"
+  },
+  {
+    "id": "f_14_0",
+    "category": "follow_14",
+    "title": {
+      "ru": "Тишина после консультации",
+      "kk": "Кеңестен кейін үнсіздік"
+    },
+    "keywords": [
+      "тишина после консультации",
+      "кеңестен кейін үнсіздік"
+    ],
+    "language": "ru",
+    "message": "После беседы осталось много деталей. Собрать для вас три главных пункта?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_14_1",
+    "category": "follow_14",
+    "title": {
+      "ru": "Тишина после консультации",
+      "kk": "Кеңестен кейін үнсіздік"
+    },
+    "keywords": [
+      "тишина после консультации",
+      "кеңестен кейін үнсіздік"
+    ],
+    "language": "ru",
+    "message": "Что из обсуждения стоит показать на примере одной недели?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_14_2",
+    "category": "follow_14",
+    "title": {
+      "ru": "Тишина после консультации",
+      "kk": "Кеңестен кейін үнсіздік"
+    },
+    "keywords": [
+      "тишина после консультации",
+      "кеңестен кейін үнсіздік"
+    ],
+    "language": "ru",
+    "message": "Какой вопрос мы не успели разобрать на консультации?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_14_3",
+    "category": "follow_14",
+    "title": {
+      "ru": "Тишина после консультации",
+      "kk": "Кеңестен кейін үнсіздік"
+    },
+    "keywords": [
+      "тишина после консультации",
+      "кеңестен кейін үнсіздік"
+    ],
+    "language": "ru",
+    "message": "Могу отделить то, что уже выяснили, от того, что ещё нужно проверить. Удобно?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_14_4",
+    "category": "follow_14",
+    "title": {
+      "ru": "Тишина после консультации",
+      "kk": "Кеңестен кейін үнсіздік"
+    },
+    "keywords": [
+      "тишина после консультации",
+      "кеңестен кейін үнсіздік"
+    ],
+    "language": "kk",
+    "message": "Кеңестің қысқаша қорытындысын жіберейін бе?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_15_0",
+    "category": "follow_15",
+    "title": {
+      "ru": "Нет ответа после цены",
+      "kk": "Бағадан кейін жауап жоқ"
+    },
+    "keywords": [
+      "нет ответа после цены",
+      "бағадан кейін жауап жоқ"
+    ],
+    "language": "ru",
+    "message": "Поможет разбивка расходов за одинаковый период?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_15_1",
+    "category": "follow_15",
+    "title": {
+      "ru": "Нет ответа после цены",
+      "kk": "Бағадан кейін жауап жоқ"
+    },
+    "keywords": [
+      "нет ответа после цены",
+      "бағадан кейін жауап жоқ"
+    ],
+    "language": "ru",
+    "message": "Что уточнить в сумме — состав или порядок оплаты?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_15_2",
+    "category": "follow_15",
+    "title": {
+      "ru": "Нет ответа после цены",
+      "kk": "Бағадан кейін жауап жоқ"
+    },
+    "keywords": [
+      "нет ответа после цены",
+      "бағадан кейін жауап жоқ"
+    ],
+    "language": "ru",
+    "message": "Для сравнения цен полезно посчитать часы практики. Помочь с расчётом?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_15_3",
+    "category": "follow_15",
+    "title": {
+      "ru": "Нет ответа после цены",
+      "kk": "Бағадан кейін жауап жоқ"
+    },
+    "keywords": [
+      "нет ответа после цены",
+      "бағадан кейін жауап жоқ"
+    ],
+    "language": "ru",
+    "message": "Хотите отдельно проверить, есть ли дополнительные расходы?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_15_4",
+    "category": "follow_15",
+    "title": {
+      "ru": "Нет ответа после цены",
+      "kk": "Бағадан кейін жауап жоқ"
+    },
+    "keywords": [
+      "нет ответа после цены",
+      "бағадан кейін жауап жоқ"
+    ],
+    "language": "kk",
+    "message": "Бағаға не кіретінін нақтылап берейін бе?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_16_0",
+    "category": "follow_16",
+    "title": {
+      "ru": "После пробного урока",
+      "kk": "Сынақ сабағынан кейін"
+    },
+    "keywords": [
+      "после пробного урока",
+      "сынақ сабағынан кейін"
+    ],
+    "language": "ru",
+    "message": "Какой момент урока запомнился лучше всего?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_16_1",
+    "category": "follow_16",
+    "title": {
+      "ru": "После пробного урока",
+      "kk": "Сынақ сабағынан кейін"
+    },
+    "keywords": [
+      "после пробного урока",
+      "сынақ сабағынан кейін"
+    ],
+    "language": "ru",
+    "message": "Темп объяснения был удобным или хотелось пауз для практики?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_16_2",
+    "category": "follow_16",
+    "title": {
+      "ru": "После пробного урока",
+      "kk": "Сынақ сабағынан кейін"
+    },
+    "keywords": [
+      "после пробного урока",
+      "сынақ сабағынан кейін"
+    ],
+    "language": "ru",
+    "message": "Получилось применить разобранный способ без подсказки?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_16_3",
+    "category": "follow_16",
+    "title": {
+      "ru": "После пробного урока",
+      "kk": "Сынақ сабағынан кейін"
+    },
+    "keywords": [
+      "после пробного урока",
+      "сынақ сабағынан кейін"
+    ],
+    "language": "ru",
+    "message": "Можно оценить урок по ясности объяснения и удобству вопросов. Что важнее?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_16_4",
+    "category": "follow_16",
+    "title": {
+      "ru": "После пробного урока",
+      "kk": "Сынақ сабағынан кейін"
+    },
+    "keywords": [
+      "после пробного урока",
+      "сынақ сабағынан кейін"
+    ],
+    "language": "kk",
+    "message": "Сынақ сабағында қай тұсы түсініксіз болды?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_17_0",
+    "category": "follow_17",
+    "title": {
+      "ru": "Обещал подумать",
+      "kk": "Ойлануға уақыт алды"
+    },
+    "keywords": [
+      "обещал подумать",
+      "ойлануға уақыт алды"
+    ],
+    "language": "ru",
+    "message": "Поможет список вопросов, которые ещё стоит проверить?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_17_1",
+    "category": "follow_17",
+    "title": {
+      "ru": "Обещал подумать",
+      "kk": "Ойлануға уақыт алды"
+    },
+    "keywords": [
+      "обещал подумать",
+      "ойлануға уақыт алды"
+    ],
+    "language": "ru",
+    "message": "Какие плюсы и минусы вы заметили за это время?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_17_2",
+    "category": "follow_17",
+    "title": {
+      "ru": "Обещал подумать",
+      "kk": "Ойлануға уақыт алды"
+    },
+    "keywords": [
+      "обещал подумать",
+      "ойлануға уақыт алды"
+    ],
+    "language": "ru",
+    "message": "Можно отложить выбор и сначала разобраться с одной темой. Какой?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_17_3",
+    "category": "follow_17",
+    "title": {
+      "ru": "Обещал подумать",
+      "kk": "Ойлануға уақыт алды"
+    },
+    "keywords": [
+      "обещал подумать",
+      "ойлануға уақыт алды"
+    ],
+    "language": "ru",
+    "message": "Остались сомнения по программе или по нагрузке?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_17_4",
+    "category": "follow_17",
+    "title": {
+      "ru": "Обещал подумать",
+      "kk": "Ойлануға уақыт алды"
+    },
+    "keywords": [
+      "обещал подумать",
+      "ойлануға уақыт алды"
+    ],
+    "language": "kk",
+    "message": "Ойлануға тағы уақыт керек пе?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_18_0",
+    "category": "follow_18",
+    "title": {
+      "ru": "После обсуждения дома",
+      "kk": "Үйдегі талқылаудан кейін"
+    },
+    "keywords": [
+      "после обсуждения дома",
+      "үйдегі талқылаудан кейін"
+    ],
+    "language": "ru",
+    "message": "Что семье хотелось бы проверить по документам?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_18_1",
+    "category": "follow_18",
+    "title": {
+      "ru": "После обсуждения дома",
+      "kk": "Үйдегі талқылаудан кейін"
+    },
+    "keywords": [
+      "после обсуждения дома",
+      "үйдегі талқылаудан кейін"
+    ],
+    "language": "ru",
+    "message": "Собрать отдельно вопросы ребёнка и родителей?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_18_2",
+    "category": "follow_18",
+    "title": {
+      "ru": "После обсуждения дома",
+      "kk": "Үйдегі талқылаудан кейін"
+    },
+    "keywords": [
+      "после обсуждения дома",
+      "үйдегі талқылаудан кейін"
+    ],
+    "language": "ru",
+    "message": "Какие условия для всех оказались одинаково важны?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_18_3",
+    "category": "follow_18",
+    "title": {
+      "ru": "После обсуждения дома",
+      "kk": "Үйдегі талқылаудан кейін"
+    },
+    "keywords": [
+      "после обсуждения дома",
+      "үйдегі талқылаудан кейін"
+    ],
+    "language": "ru",
+    "message": "Могу коротко изложить план занятий для домашнего обсуждения. Что включить?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_18_4",
+    "category": "follow_18",
+    "title": {
+      "ru": "После обсуждения дома",
+      "kk": "Үйдегі талқылаудан кейін"
+    },
+    "keywords": [
+      "после обсуждения дома",
+      "үйдегі талқылаудан кейін"
+    ],
+    "language": "kk",
+    "message": "Отбасыңызда қандай сұрақ туындады?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_19_0",
+    "category": "follow_19",
+    "title": {
+      "ru": "Обещал оплатить",
+      "kk": "Төлемді жоспарлады"
+    },
+    "keywords": [
+      "обещал оплатить",
+      "төлемді жоспарлады"
+    ],
+    "language": "ru",
+    "message": "Перед любым платежом полезно сверить получателя. Нужна памятка?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_19_1",
+    "category": "follow_19",
+    "title": {
+      "ru": "Обещал оплатить",
+      "kk": "Төлемді жоспарлады"
+    },
+    "keywords": [
+      "обещал оплатить",
+      "төлемді жоспарлады"
+    ],
+    "language": "ru",
+    "message": "Остались вопросы к договору перед оплатой?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_19_2",
+    "category": "follow_19",
+    "title": {
+      "ru": "Обещал оплатить",
+      "kk": "Төлемді жоспарлады"
+    },
+    "keywords": [
+      "обещал оплатить",
+      "төлемді жоспарлады"
+    ],
+    "language": "ru",
+    "message": "Помочь проверить, как складывается итоговая сумма?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_19_3",
+    "category": "follow_19",
+    "title": {
+      "ru": "Обещал оплатить",
+      "kk": "Төлемді жоспарлады"
+    },
+    "keywords": [
+      "обещал оплатить",
+      "төлемді жоспарлады"
+    ],
+    "language": "ru",
+    "message": "Если планы изменились, можно сделать паузу без объяснений.",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_19_4",
+    "category": "follow_19",
+    "title": {
+      "ru": "Обещал оплатить",
+      "kk": "Төлемді жоспарлады"
+    },
+    "keywords": [
+      "обещал оплатить",
+      "төлемді жоспарлады"
+    ],
+    "language": "kk",
+    "message": "Төлем шарттарының қай тұсын нақтылайық?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_20_0",
+    "category": "follow_20",
+    "title": {
+      "ru": "Старт в следующем месяце",
+      "kk": "Келесі айда бастау"
+    },
+    "keywords": [
+      "старт в следующем месяце",
+      "келесі айда бастау"
+    ],
+    "language": "ru",
+    "message": "Уже знаете, какие дни освободятся в новом месяце?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_20_1",
+    "category": "follow_20",
+    "title": {
+      "ru": "Старт в следующем месяце",
+      "kk": "Келесі айда бастау"
+    },
+    "keywords": [
+      "старт в следующем месяце",
+      "келесі айда бастау"
+    ],
+    "language": "ru",
+    "message": "Составить список того, что стоит повторить до начала?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_20_2",
+    "category": "follow_20",
+    "title": {
+      "ru": "Старт в следующем месяце",
+      "kk": "Келесі айда бастау"
+    },
+    "keywords": [
+      "старт в следующем месяце",
+      "келесі айда бастау"
+    ],
+    "language": "ru",
+    "message": "Какая школьная тема будет первой в следующем месяце?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_20_3",
+    "category": "follow_20",
+    "title": {
+      "ru": "Старт в следующем месяце",
+      "kk": "Келесі айда бастау"
+    },
+    "keywords": [
+      "старт в следующем месяце",
+      "келесі айда бастау"
+    ],
+    "language": "ru",
+    "message": "Хотите сверить план с каникулами до выбора даты?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_20_4",
+    "category": "follow_20",
+    "title": {
+      "ru": "Старт в следующем месяце",
+      "kk": "Келесі айда бастау"
+    },
+    "keywords": [
+      "старт в следующем месяце",
+      "келесі айда бастау"
+    ],
+    "language": "kk",
+    "message": "Келесі айдағы кестеңіз белгілі болды ма?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_21_0",
+    "category": "follow_21",
+    "title": {
+      "ru": "Выбор между школами",
+      "kk": "Мектептерді таңдау"
+    },
+    "keywords": [
+      "выбор между школами",
+      "мектептерді таңдау"
+    ],
+    "language": "ru",
+    "message": "Подготовить одинаковые вопросы для обеих школ?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_21_1",
+    "category": "follow_21",
+    "title": {
+      "ru": "Выбор между школами",
+      "kk": "Мектептерді таңдау"
+    },
+    "keywords": [
+      "выбор между школами",
+      "мектептерді таңдау"
+    ],
+    "language": "ru",
+    "message": "Какой вариант оставляет больше времени на самостоятельную работу?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_21_2",
+    "category": "follow_21",
+    "title": {
+      "ru": "Выбор между школами",
+      "kk": "Мектептерді таңдау"
+    },
+    "keywords": [
+      "выбор между школами",
+      "мектептерді таңдау"
+    ],
+    "language": "ru",
+    "message": "Сравнивали, как можно получить ответ на трудный вопрос?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_21_3",
+    "category": "follow_21",
+    "title": {
+      "ru": "Выбор между школами",
+      "kk": "Мектептерді таңдау"
+    },
+    "keywords": [
+      "выбор между школами",
+      "мектептерді таңдау"
+    ],
+    "language": "ru",
+    "message": "Что оказалось сложнее сравнить — программу или условия договора?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_21_4",
+    "category": "follow_21",
+    "title": {
+      "ru": "Выбор между школами",
+      "kk": "Мектептерді таңдау"
+    },
+    "keywords": [
+      "выбор между школами",
+      "мектептерді таңдау"
+    ],
+    "language": "kk",
+    "message": "Қай мектептің кестесі қолайлырақ?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_22_0",
+    "category": "follow_22",
+    "title": {
+      "ru": "После выбора другого курса",
+      "kk": "Басқа курс таңдалды"
+    },
+    "keywords": [
+      "после выбора другого курса",
+      "басқа курс таңдалды"
+    ],
+    "language": "ru",
+    "message": "Вы просили вернуться к теме после старта. Как прошла первая неделя?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_22_1",
+    "category": "follow_22",
+    "title": {
+      "ru": "После выбора другого курса",
+      "kk": "Басқа курс таңдалды"
+    },
+    "keywords": [
+      "после выбора другого курса",
+      "басқа курс таңдалды"
+    ],
+    "language": "ru",
+    "message": "Какие темы новый план уже закрывает?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_22_2",
+    "category": "follow_22",
+    "title": {
+      "ru": "После выбора другого курса",
+      "kk": "Басқа курс таңдалды"
+    },
+    "keywords": [
+      "после выбора другого курса",
+      "басқа курс таңдалды"
+    ],
+    "language": "ru",
+    "message": "Нужен способ проверить, как меняется результат на пробных?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_22_3",
+    "category": "follow_22",
+    "title": {
+      "ru": "После выбора другого курса",
+      "kk": "Басқа курс таңдалды"
+    },
+    "keywords": [
+      "после выбора другого курса",
+      "басқа курс таңдалды"
+    ],
+    "language": "ru",
+    "message": "Хотите сверить текущую нагрузку с первоначальным планом?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_22_4",
+    "category": "follow_22",
+    "title": {
+      "ru": "После выбора другого курса",
+      "kk": "Басқа курс таңдалды"
+    },
+    "keywords": [
+      "после выбора другого курса",
+      "басқа курс таңдалды"
+    ],
+    "language": "kk",
+    "message": "Жаңа курстың қарқыны сізге сай келе ме?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_23_0",
+    "category": "follow_23",
+    "title": {
+      "ru": "Нет связи после переписки",
+      "kk": "Хаттан кейін байланыс үзілді"
+    },
+    "keywords": [
+      "нет связи после переписки",
+      "хаттан кейін байланыс үзілді"
+    ],
+    "language": "ru",
+    "message": "Возможно, удобнее получить один короткий итог вместо нескольких сообщений?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_23_1",
+    "category": "follow_23",
+    "title": {
+      "ru": "Нет связи после переписки",
+      "kk": "Хаттан кейін байланыс үзілді"
+    },
+    "keywords": [
+      "нет связи после переписки",
+      "хаттан кейін байланыс үзілді"
+    ],
+    "language": "ru",
+    "message": "Какой канал сейчас удобен для ответа?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_23_2",
+    "category": "follow_23",
+    "title": {
+      "ru": "Нет связи после переписки",
+      "kk": "Хаттан кейін байланыс үзілді"
+    },
+    "keywords": [
+      "нет связи после переписки",
+      "хаттан кейін байланыс үзілді"
+    ],
+    "language": "ru",
+    "message": "Могу оставить вам памятку по выбору предметов. Нужна?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_23_3",
+    "category": "follow_23",
+    "title": {
+      "ru": "Нет связи после переписки",
+      "kk": "Хаттан кейін байланыс үзілді"
+    },
+    "keywords": [
+      "нет связи после переписки",
+      "хаттан кейін байланыс үзілді"
+    ],
+    "language": "ru",
+    "message": "Если продолжение неудобно, остановлю переписку.",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_23_4",
+    "category": "follow_23",
+    "title": {
+      "ru": "Нет связи после переписки",
+      "kk": "Хаттан кейін байланыс үзілді"
+    },
+    "keywords": [
+      "нет связи после переписки",
+      "хаттан кейін байланыс үзілді"
+    ],
+    "language": "kk",
+    "message": "Қысқаша ақпарат жеткілікті ме?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_24_0",
+    "category": "follow_24",
+    "title": {
+      "ru": "Прочитал предложение",
+      "kk": "Ұсынысты оқыды"
+    },
+    "keywords": [
+      "прочитал предложение",
+      "ұсынысты оқыды"
+    ],
+    "language": "ru",
+    "message": "В предложении много пунктов. Какой разобрать первым?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_24_1",
+    "category": "follow_24",
+    "title": {
+      "ru": "Прочитал предложение",
+      "kk": "Ұсынысты оқыды"
+    },
+    "keywords": [
+      "прочитал предложение",
+      "ұсынысты оқыды"
+    ],
+    "language": "ru",
+    "message": "Выделить только сведения о формате занятий?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_24_2",
+    "category": "follow_24",
+    "title": {
+      "ru": "Прочитал предложение",
+      "kk": "Ұсынысты оқыды"
+    },
+    "keywords": [
+      "прочитал предложение",
+      "ұсынысты оқыды"
+    ],
+    "language": "ru",
+    "message": "Какая часть описания показалась неясной?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_24_3",
+    "category": "follow_24",
+    "title": {
+      "ru": "Прочитал предложение",
+      "kk": "Ұсынысты оқыды"
+    },
+    "keywords": [
+      "прочитал предложение",
+      "ұсынысты оқыды"
+    ],
+    "language": "ru",
+    "message": "Могу показать разницу между двумя вариантами на одном примере. Полезно?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_24_4",
+    "category": "follow_24",
+    "title": {
+      "ru": "Прочитал предложение",
+      "kk": "Ұсынысты оқыды"
+    },
+    "keywords": [
+      "прочитал предложение",
+      "ұсынысты оқыды"
+    ],
+    "language": "kk",
+    "message": "Ұсыныстың негізгі шарттарын бөліп көрсетейін бе?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_25_0",
+    "category": "follow_25",
+    "title": {
+      "ru": "Просил написать позже",
+      "kk": "Кейін жазуды сұрады"
+    },
+    "keywords": [
+      "просил написать позже",
+      "кейін жазуды сұрады"
+    ],
+    "language": "ru",
+    "message": "Пишу в согласованное время. С какого вопроса продолжим?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_25_1",
+    "category": "follow_25",
+    "title": {
+      "ru": "Просил написать позже",
+      "kk": "Кейін жазуды сұрады"
+    },
+    "keywords": [
+      "просил написать позже",
+      "кейін жазуды сұрады"
+    ],
+    "language": "ru",
+    "message": "Вернуться к нашему плану или сначала обновить цель?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_25_2",
+    "category": "follow_25",
+    "title": {
+      "ru": "Просил написать позже",
+      "kk": "Кейін жазуды сұрады"
+    },
+    "keywords": [
+      "просил написать позже",
+      "кейін жазуды сұрады"
+    ],
+    "language": "ru",
+    "message": "Могу напомнить, где остановились, одним сообщением. Удобно?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_25_3",
+    "category": "follow_25",
+    "title": {
+      "ru": "Просил написать позже",
+      "kk": "Кейін жазуды сұрады"
+    },
+    "keywords": [
+      "просил написать позже",
+      "кейін жазуды сұрады"
+    ],
+    "language": "ru",
+    "message": "Что изменилось в расписании с прошлого разговора?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_25_4",
+    "category": "follow_25",
+    "title": {
+      "ru": "Просил написать позже",
+      "kk": "Кейін жазуды сұрады"
+    },
+    "keywords": [
+      "просил написать позже",
+      "кейін жазуды сұрады"
+    ],
+    "language": "kk",
+    "message": "Келіскен уақытта жазып отырмын. Қай жерден жалғастырайық?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_26_0",
+    "category": "follow_26",
+    "title": {
+      "ru": "Пропущенный звонок",
+      "kk": "Жауапсыз қоңырау"
+    },
+    "keywords": [
+      "пропущенный звонок",
+      "жауапсыз қоңырау"
+    ],
+    "language": "ru",
+    "message": "Не удалось поговорить. Написать суть здесь?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_26_1",
+    "category": "follow_26",
+    "title": {
+      "ru": "Пропущенный звонок",
+      "kk": "Жауапсыз қоңырау"
+    },
+    "keywords": [
+      "пропущенный звонок",
+      "жауапсыз қоңырау"
+    ],
+    "language": "ru",
+    "message": "Какой вопрос удобнее решить в чате без звонка?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_26_2",
+    "category": "follow_26",
+    "title": {
+      "ru": "Пропущенный звонок",
+      "kk": "Жауапсыз қоңырау"
+    },
+    "keywords": [
+      "пропущенный звонок",
+      "жауапсыз қоңырау"
+    ],
+    "language": "ru",
+    "message": "Могу прислать краткий список тем нашего разговора. Нужен?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_26_3",
+    "category": "follow_26",
+    "title": {
+      "ru": "Пропущенный звонок",
+      "kk": "Жауапсыз қоңырау"
+    },
+    "keywords": [
+      "пропущенный звонок",
+      "жауапсыз қоңырау"
+    ],
+    "language": "ru",
+    "message": "Если голосом проще, предложите удобное окно для связи.",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_26_4",
+    "category": "follow_26",
+    "title": {
+      "ru": "Пропущенный звонок",
+      "kk": "Жауапсыз қоңырау"
+    },
+    "keywords": [
+      "пропущенный звонок",
+      "жауапсыз қоңырау"
+    ],
+    "language": "kk",
+    "message": "Қоңыраудың орнына осында жазайын ба?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_27_0",
+    "category": "follow_27",
+    "title": {
+      "ru": "Сомнения в онлайне",
+      "kk": "Онлайнға күмән"
+    },
+    "keywords": [
+      "сомнения в онлайне",
+      "онлайнға күмән"
+    ],
+    "language": "ru",
+    "message": "Что дома сильнее всего отвлекает от занятий?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_27_1",
+    "category": "follow_27",
+    "title": {
+      "ru": "Сомнения в онлайне",
+      "kk": "Онлайнға күмән"
+    },
+    "keywords": [
+      "сомнения в онлайне",
+      "онлайнға күмән"
+    ],
+    "language": "ru",
+    "message": "Сравним время на дорогу и условия дома?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_27_2",
+    "category": "follow_27",
+    "title": {
+      "ru": "Сомнения в онлайне",
+      "kk": "Онлайнға күмән"
+    },
+    "keywords": [
+      "сомнения в онлайне",
+      "онлайнға күмән"
+    ],
+    "language": "ru",
+    "message": "Хотите список вопросов о том, как получить помощь онлайн?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_27_3",
+    "category": "follow_27",
+    "title": {
+      "ru": "Сомнения в онлайне",
+      "kk": "Онлайнға күмән"
+    },
+    "keywords": [
+      "сомнения в онлайне",
+      "онлайнға күмән"
+    ],
+    "language": "ru",
+    "message": "Насколько удобно пользоваться вашим устройством для заданий?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_27_4",
+    "category": "follow_27",
+    "title": {
+      "ru": "Сомнения в онлайне",
+      "kk": "Онлайнға күмән"
+    },
+    "keywords": [
+      "сомнения в онлайне",
+      "онлайнға күмән"
+    ],
+    "language": "kk",
+    "message": "Онлайн сабақта сұрақ қою ыңғайлы ма?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_28_0",
+    "category": "follow_28",
+    "title": {
+      "ru": "Сомнения в прогрессе",
+      "kk": "Ілгерілеуге күмән"
+    },
+    "keywords": [
+      "сомнения в прогрессе",
+      "ілгерілеуге күмән"
+    ],
+    "language": "ru",
+    "message": "Какую тему стоит проверить повторно через неделю?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_28_1",
+    "category": "follow_28",
+    "title": {
+      "ru": "Сомнения в прогрессе",
+      "kk": "Ілгерілеуге күмән"
+    },
+    "keywords": [
+      "сомнения в прогрессе",
+      "ілгерілеуге күмән"
+    ],
+    "language": "ru",
+    "message": "Поможет таблица ошибок по последним пробным?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_28_2",
+    "category": "follow_28",
+    "title": {
+      "ru": "Сомнения в прогрессе",
+      "kk": "Ілгерілеуге күмән"
+    },
+    "keywords": [
+      "сомнения в прогрессе",
+      "ілгерілеуге күмән"
+    ],
+    "language": "ru",
+    "message": "Какой навык вы хотели бы заметно улучшить?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_28_3",
+    "category": "follow_28",
+    "title": {
+      "ru": "Сомнения в прогрессе",
+      "kk": "Ілгерілеуге күмән"
+    },
+    "keywords": [
+      "сомнения в прогрессе",
+      "ілгерілеуге күмән"
+    ],
+    "language": "ru",
+    "message": "Сравним скорость и точность на заданиях одного уровня?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_28_4",
+    "category": "follow_28",
+    "title": {
+      "ru": "Сомнения в прогрессе",
+      "kk": "Ілгерілеуге күмән"
+    },
+    "keywords": [
+      "сомнения в прогрессе",
+      "ілгерілеуге күмән"
+    ],
+    "language": "kk",
+    "message": "Нәтижені қай көрсеткішпен бағалаймыз?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_29_0",
+    "category": "follow_29",
+    "title": {
+      "ru": "Бюджет пока ограничен",
+      "kk": "Қаражат шектеулі"
+    },
+    "keywords": [
+      "бюджет пока ограничен",
+      "қаражат шектеулі"
+    ],
+    "language": "ru",
+    "message": "Хотите наметить самостоятельный план без расходов?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_29_1",
+    "category": "follow_29",
+    "title": {
+      "ru": "Бюджет пока ограничен",
+      "kk": "Қаражат шектеулі"
+    },
+    "keywords": [
+      "бюджет пока ограничен",
+      "қаражат шектеулі"
+    ],
+    "language": "ru",
+    "message": "Что уже есть для подготовки дома?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_29_2",
+    "category": "follow_29",
+    "title": {
+      "ru": "Бюджет пока ограничен",
+      "kk": "Қаражат шектеулі"
+    },
+    "keywords": [
+      "бюджет пока ограничен",
+      "қаражат шектеулі"
+    ],
+    "language": "ru",
+    "message": "Можно начать с разбора прошлых ошибок. Выбрать тему?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_29_3",
+    "category": "follow_29",
+    "title": {
+      "ru": "Бюджет пока ограничен",
+      "kk": "Қаражат шектеулі"
+    },
+    "keywords": [
+      "бюджет пока ограничен",
+      "қаражат шектеулі"
+    ],
+    "language": "ru",
+    "message": "Помогу найти задачи, которые можно решить без покупки курса. С чего начать?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_29_4",
+    "category": "follow_29",
+    "title": {
+      "ru": "Бюджет пока ограничен",
+      "kk": "Қаражат шектеулі"
+    },
+    "keywords": [
+      "бюджет пока ограничен",
+      "қаражат шектеулі"
+    ],
+    "language": "kk",
+    "message": "Шығынсыз дайындық жоспары керек пе?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_30_0",
+    "category": "follow_30",
+    "title": {
+      "ru": "Только профильные",
+      "kk": "Тек бейіндік пәндер"
+    },
+    "keywords": [
+      "только профильные",
+      "тек бейіндік пәндер"
+    ],
+    "language": "ru",
+    "message": "Как делится время между двумя профильными предметами?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_30_1",
+    "category": "follow_30",
+    "title": {
+      "ru": "Только профильные",
+      "kk": "Тек бейіндік пәндер"
+    },
+    "keywords": [
+      "только профильные",
+      "тек бейіндік пәндер"
+    ],
+    "language": "ru",
+    "message": "Какая тема чаще снижает балл?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_30_2",
+    "category": "follow_30",
+    "title": {
+      "ru": "Только профильные",
+      "kk": "Тек бейіндік пәндер"
+    },
+    "keywords": [
+      "только профильные",
+      "тек бейіндік пәндер"
+    ],
+    "language": "ru",
+    "message": "Оценим, где нужна практика, а где теория?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_30_3",
+    "category": "follow_30",
+    "title": {
+      "ru": "Только профильные",
+      "kk": "Тек бейіндік пәндер"
+    },
+    "keywords": [
+      "только профильные",
+      "тек бейіндік пәндер"
+    ],
+    "language": "ru",
+    "message": "Хотите сверить приоритеты с последним пробным?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_30_4",
+    "category": "follow_30",
+    "title": {
+      "ru": "Только профильные",
+      "kk": "Тек бейіндік пәндер"
+    },
+    "keywords": [
+      "только профильные",
+      "тек бейіндік пәндер"
+    ],
+    "language": "kk",
+    "message": "Қай бейіндік пәнге уақыт жетпей жүр?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_31_0",
+    "category": "follow_31",
+    "title": {
+      "ru": "Предметы ещё не выбраны",
+      "kk": "Пәндер әлі таңдалмады"
+    },
+    "keywords": [
+      "предметы ещё не выбраны",
+      "пәндер әлі таңдалмады"
+    ],
+    "language": "ru",
+    "message": "Какие комбинации ещё рассматриваете?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_31_1",
+    "category": "follow_31",
+    "title": {
+      "ru": "Предметы ещё не выбраны",
+      "kk": "Пәндер әлі таңдалмады"
+    },
+    "keywords": [
+      "предметы ещё не выбраны",
+      "пәндер әлі таңдалмады"
+    ],
+    "language": "ru",
+    "message": "Составим список программ для проверки требований?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_31_2",
+    "category": "follow_31",
+    "title": {
+      "ru": "Предметы ещё не выбраны",
+      "kk": "Пәндер әлі таңдалмады"
+    },
+    "keywords": [
+      "предметы ещё не выбраны",
+      "пәндер әлі таңдалмады"
+    ],
+    "language": "ru",
+    "message": "В чём легче учиться — в любимом предмете или в том, где выше балл?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_31_3",
+    "category": "follow_31",
+    "title": {
+      "ru": "Предметы ещё не выбраны",
+      "kk": "Пәндер әлі таңдалмады"
+    },
+    "keywords": [
+      "предметы ещё не выбраны",
+      "пәндер әлі таңдалмады"
+    ],
+    "language": "ru",
+    "message": "Какие занятия вне школы подсказывают направление?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_31_4",
+    "category": "follow_31",
+    "title": {
+      "ru": "Предметы ещё не выбраны",
+      "kk": "Пәндер әлі таңдалмады"
+    },
+    "keywords": [
+      "предметы ещё не выбраны",
+      "пәндер әлі таңдалмады"
+    ],
+    "language": "kk",
+    "message": "Қай пәнге қызығушылығыңыз басым?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_32_0",
+    "category": "follow_32",
+    "title": {
+      "ru": "Запрос пробного урока",
+      "kk": "Сынақ сабағын сұрады"
+    },
+    "keywords": [
+      "запрос пробного урока",
+      "сынақ сабағын сұрады"
+    ],
+    "language": "ru",
+    "message": "Уточнить доступность пробного по конкретному предмету?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_32_1",
+    "category": "follow_32",
+    "title": {
+      "ru": "Запрос пробного урока",
+      "kk": "Сынақ сабағын сұрады"
+    },
+    "keywords": [
+      "запрос пробного урока",
+      "сынақ сабағын сұрады"
+    ],
+    "language": "ru",
+    "message": "Какую тему хотелось бы увидеть на примере?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_32_2",
+    "category": "follow_32",
+    "title": {
+      "ru": "Запрос пробного урока",
+      "kk": "Сынақ сабағын сұрады"
+    },
+    "keywords": [
+      "запрос пробного урока",
+      "сынақ сабағын сұрады"
+    ],
+    "language": "ru",
+    "message": "Предложить критерии оценки преподавания перед просмотром?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_32_3",
+    "category": "follow_32",
+    "title": {
+      "ru": "Запрос пробного урока",
+      "kk": "Сынақ сабағын сұрады"
+    },
+    "keywords": [
+      "запрос пробного урока",
+      "сынақ сабағын сұрады"
+    ],
+    "language": "ru",
+    "message": "Что для вас важнее проверить на пробном — темп или обратную связь?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_32_4",
+    "category": "follow_32",
+    "title": {
+      "ru": "Запрос пробного урока",
+      "kk": "Сынақ сабағын сұрады"
+    },
+    "keywords": [
+      "запрос пробного урока",
+      "сынақ сабағын сұрады"
+    ],
+    "language": "kk",
+    "message": "Сынақ сабағының бар-жоғын қай пәннен білейін?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_33_0",
+    "category": "follow_33",
+    "title": {
+      "ru": "Результаты пробного ЕНТ",
+      "kk": "ҰБТ сынағының нәтижесі"
+    },
+    "keywords": [
+      "результаты пробного ент",
+      "ұбт сынағының нәтижесі"
+    ],
+    "language": "ru",
+    "message": "Где потерялись баллы — в теории или из-за времени?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_33_1",
+    "category": "follow_33",
+    "title": {
+      "ru": "Результаты пробного ЕНТ",
+      "kk": "ҰБТ сынағының нәтижесі"
+    },
+    "keywords": [
+      "результаты пробного ент",
+      "ұбт сынағының нәтижесі"
+    ],
+    "language": "ru",
+    "message": "Можно разобрать тип ошибки без отправки личного отчёта. Какой выберем?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_33_2",
+    "category": "follow_33",
+    "title": {
+      "ru": "Результаты пробного ЕНТ",
+      "kk": "ҰБТ сынағының нәтижесі"
+    },
+    "keywords": [
+      "результаты пробного ент",
+      "ұбт сынағының нәтижесі"
+    ],
+    "language": "ru",
+    "message": "Что стало легче по сравнению с прошлым тестом?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_33_3",
+    "category": "follow_33",
+    "title": {
+      "ru": "Результаты пробного ЕНТ",
+      "kk": "ҰБТ сынағының нәтижесі"
+    },
+    "keywords": [
+      "результаты пробного ент",
+      "ұбт сынағының нәтижесі"
+    ],
+    "language": "ru",
+    "message": "Составим план повторения по одной слабой теме?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_33_4",
+    "category": "follow_33",
+    "title": {
+      "ru": "Результаты пробного ЕНТ",
+      "kk": "ҰБТ сынағының нәтижесі"
+    },
+    "keywords": [
+      "результаты пробного ент",
+      "ұбт сынағының нәтижесі"
+    ],
+    "language": "kk",
+    "message": "Сынақта қай тапсырмаға көп уақыт кетті?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_34_0",
+    "category": "follow_34",
+    "title": {
+      "ru": "Родитель выбирает",
+      "kk": "Ата-ана шешім қабылдауда"
+    },
+    "keywords": [
+      "родитель выбирает",
+      "ата-ана шешім қабылдауда"
+    ],
+    "language": "ru",
+    "message": "Как ребёнок сам оценивает будущую нагрузку?",
+    "audience": "parent",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_34_1",
+    "category": "follow_34",
+    "title": {
+      "ru": "Родитель выбирает",
+      "kk": "Ата-ана шешім қабылдауда"
+    },
+    "keywords": [
+      "родитель выбирает",
+      "ата-ана шешім қабылдауда"
+    ],
+    "language": "ru",
+    "message": "Какие признаки прогресса вам важно видеть дома?",
+    "audience": "parent",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_34_2",
+    "category": "follow_34",
+    "title": {
+      "ru": "Родитель выбирает",
+      "kk": "Ата-ана шешім қабылдауда"
+    },
+    "keywords": [
+      "родитель выбирает",
+      "ата-ана шешім қабылдауда"
+    ],
+    "language": "ru",
+    "message": "Поможет отдельная сводка условий для семьи?",
+    "audience": "parent",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_34_3",
+    "category": "follow_34",
+    "title": {
+      "ru": "Родитель выбирает",
+      "kk": "Ата-ана шешім қабылдауда"
+    },
+    "keywords": [
+      "родитель выбирает",
+      "ата-ана шешім қабылдауда"
+    ],
+    "language": "ru",
+    "message": "Что хотелось бы уточнить о самостоятельной работе ребёнка?",
+    "audience": "parent",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_34_4",
+    "category": "follow_34",
+    "title": {
+      "ru": "Родитель выбирает",
+      "kk": "Ата-ана шешім қабылдауда"
+    },
+    "keywords": [
+      "родитель выбирает",
+      "ата-ана шешім қабылдауда"
+    ],
+    "language": "kk",
+    "message": "Балаңызға қандай қолдау қажет деп ойлайсыз?",
+    "audience": "parent",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_35_0",
+    "category": "follow_35",
+    "title": {
+      "ru": "После отказа и нового запроса",
+      "kk": "Қайта өтініштен кейін"
+    },
+    "keywords": [
+      "после отказа и нового запроса",
+      "қайта өтініштен кейін"
+    ],
+    "language": "ru",
+    "message": "Спасибо, что сами вернулись. Что изменилось в вашей цели?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_35_1",
+    "category": "follow_35",
+    "title": {
+      "ru": "После отказа и нового запроса",
+      "kk": "Қайта өтініштен кейін"
+    },
+    "keywords": [
+      "после отказа и нового запроса",
+      "қайта өтініштен кейін"
+    ],
+    "language": "ru",
+    "message": "Какая часть прежнего предложения теперь интересна?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_35_2",
+    "category": "follow_35",
+    "title": {
+      "ru": "После отказа и нового запроса",
+      "kk": "Қайта өтініштен кейін"
+    },
+    "keywords": [
+      "после отказа и нового запроса",
+      "қайта өтініштен кейін"
+    ],
+    "language": "ru",
+    "message": "Начать с нового плана, не возвращаясь к прошлому выбору?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_35_3",
+    "category": "follow_35",
+    "title": {
+      "ru": "После отказа и нового запроса",
+      "kk": "Қайта өтініштен кейін"
+    },
+    "keywords": [
+      "после отказа и нового запроса",
+      "қайта өтініштен кейін"
+    ],
+    "language": "ru",
+    "message": "Что точно не стоит включать в обсуждение на этот раз?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_35_4",
+    "category": "follow_35",
+    "title": {
+      "ru": "После отказа и нового запроса",
+      "kk": "Қайта өтініштен кейін"
+    },
+    "keywords": [
+      "после отказа и нового запроса",
+      "қайта өтініштен кейін"
+    ],
+    "language": "kk",
+    "message": "Қайта жазғаныңызға рақмет. Қазір не маңызды?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_36_0",
+    "category": "follow_36",
+    "title": {
+      "ru": "Давний интерес к курсу",
+      "kk": "Бұрынғы қызығушылық"
+    },
+    "keywords": [
+      "давний интерес к курсу",
+      "бұрынғы қызығушылық"
+    ],
+    "language": "ru",
+    "message": "Вы просили напомнить о подготовке. Как прошёл учебный период?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_36_1",
+    "category": "follow_36",
+    "title": {
+      "ru": "Давний интерес к курсу",
+      "kk": "Бұрынғы қызығушылық"
+    },
+    "keywords": [
+      "давний интерес к курсу",
+      "бұрынғы қызығушылық"
+    ],
+    "language": "ru",
+    "message": "Сохранилась прежняя комбинация предметов?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_36_2",
+    "category": "follow_36",
+    "title": {
+      "ru": "Давний интерес к курсу",
+      "kk": "Бұрынғы қызығушылық"
+    },
+    "keywords": [
+      "давний интерес к курсу",
+      "бұрынғы қызығушылық"
+    ],
+    "language": "ru",
+    "message": "Какие способы занятий уже успели попробовать?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_36_3",
+    "category": "follow_36",
+    "title": {
+      "ru": "Давний интерес к курсу",
+      "kk": "Бұрынғы қызығушылық"
+    },
+    "keywords": [
+      "давний интерес к курсу",
+      "бұрынғы қызығушылық"
+    ],
+    "language": "ru",
+    "message": "Поможет сверка старого плана с текущей целью?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_36_4",
+    "category": "follow_36",
+    "title": {
+      "ru": "Давний интерес к курсу",
+      "kk": "Бұрынғы қызығушылық"
+    },
+    "keywords": [
+      "давний интерес к курсу",
+      "бұрынғы қызығушылық"
+    ],
+    "language": "kk",
+    "message": "Бұрынғы жоспарыңыз әлі қолайлы ма?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": true
+  },
+  {
+    "id": "f_37_0",
+    "category": "follow_37",
+    "title": {
+      "ru": "Запрошенные материалы",
+      "kk": "Сұралған материалдар"
+    },
+    "keywords": [
+      "запрошенные материалы",
+      "сұралған материалдар"
+    ],
+    "language": "ru",
+    "message": "Какие сведения выделить в письменном обзоре?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_37_1",
+    "category": "follow_37",
+    "title": {
+      "ru": "Запрошенные материалы",
+      "kk": "Сұралған материалдар"
+    },
+    "keywords": [
+      "запрошенные материалы",
+      "сұралған материалдар"
+    ],
+    "language": "ru",
+    "message": "Удобнее получить программу по предметам или по этапам?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_37_2",
+    "category": "follow_37",
+    "title": {
+      "ru": "Запрошенные материалы",
+      "kk": "Сұралған материалдар"
+    },
+    "keywords": [
+      "запрошенные материалы",
+      "сұралған материалдар"
+    ],
+    "language": "ru",
+    "message": "Приложить перечень вопросов для проверки условий?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_37_3",
+    "category": "follow_37",
+    "title": {
+      "ru": "Запрошенные материалы",
+      "kk": "Сұралған материалдар"
+    },
+    "keywords": [
+      "запрошенные материалы",
+      "сұралған материалдар"
+    ],
+    "language": "ru",
+    "message": "Что можно пропустить, чтобы сообщение было короче?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_37_4",
+    "category": "follow_37",
+    "title": {
+      "ru": "Запрошенные материалы",
+      "kk": "Сұралған материалдар"
+    },
+    "keywords": [
+      "запрошенные материалы",
+      "сұралған материалдар"
+    ],
+    "language": "kk",
+    "message": "Ақпаратты қандай ретпен жіберейін?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_38_0",
+    "category": "follow_38",
+    "title": {
+      "ru": "Прерванная консультация",
+      "kk": "Аяқталмаған кеңес"
+    },
+    "keywords": [
+      "прерванная консультация",
+      "аяқталмаған кеңес"
+    ],
+    "language": "ru",
+    "message": "Мы остановились на выборе формата. Продолжить письменно?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_38_1",
+    "category": "follow_38",
+    "title": {
+      "ru": "Прерванная консультация",
+      "kk": "Аяқталмаған кеңес"
+    },
+    "keywords": [
+      "прерванная консультация",
+      "аяқталмаған кеңес"
+    ],
+    "language": "ru",
+    "message": "Напомнить уже согласованные пункты?",
+    "audience": "all",
+    "tone": "short",
+    "stage": 2,
+    "strategy": "choice",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_38_2",
+    "category": "follow_38",
+    "title": {
+      "ru": "Прерванная консультация",
+      "kk": "Аяқталмаған кеңес"
+    },
+    "keywords": [
+      "прерванная консультация",
+      "аяқталмаған кеңес"
+    ],
+    "language": "ru",
+    "message": "Какую тему оставить для следующего разговора?",
+    "audience": "all",
+    "tone": "expert",
+    "stage": 2,
+    "strategy": "value",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_38_3",
+    "category": "follow_38",
+    "title": {
+      "ru": "Прерванная консультация",
+      "kk": "Аяқталмаған кеңес"
+    },
+    "keywords": [
+      "прерванная консультация",
+      "аяқталмаған кеңес"
+    ],
+    "language": "ru",
+    "message": "Можем закончить консультацию одним ответом. Что сейчас главное?",
+    "audience": "all",
+    "tone": "reasoned",
+    "stage": 3,
+    "strategy": "feedback",
+    "requiresConsent": false
+  },
+  {
+    "id": "f_38_4",
+    "category": "follow_38",
+    "title": {
+      "ru": "Прерванная консультация",
+      "kk": "Аяқталмаған кеңес"
+    },
+    "keywords": [
+      "прерванная консультация",
+      "аяқталмаған кеңес"
+    ],
+    "language": "kk",
+    "message": "Үзіліп қалған әңгімені қазір жалғастырған ыңғайлы ма?",
+    "audience": "all",
+    "tone": "friendly",
+    "stage": 1,
+    "strategy": "conversation",
+    "requiresConsent": false
   }
 ]

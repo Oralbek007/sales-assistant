@@ -8,7 +8,7 @@ class PublicFiles(unittest.TestCase):
         root = Path("webapp")
         allowed = {
             "index.html", "assets/logo.svg", "css/style.css",
-            "js/ai.js", "js/app.js", "js/scripts.js", "js/storage.js",
+            "js/dialogue.js", "js/ai.js", "js/app.js", "js/scripts.js", "js/storage.js",
             "js/search.js", "js/telegram.js",
             "data/company.json", "data/followups.json", "data/objections.json",
         }

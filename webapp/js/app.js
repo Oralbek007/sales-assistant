@@ -1,3 +1,4 @@
+import { classify, followCategory } from "./dialogue.js";
 import { aiAssistant } from "./ai.js";
 import { library, fill, candidates, personalize } from "./scripts.js";
 import { match } from "./search.js";
@@ -192,7 +193,7 @@ function remember(s) {
 function detail(s, list) {
   remember(s);
   let variant = list.filter((x) => x.category === s.category);
-  if (variant.length < 2)
+  if (variant.length < 2 && !s.closed && !s.requiresConsent)
     variant = list.filter(
       (x) => x.type === s.type && x.language === s.language,
     );
@@ -212,12 +213,27 @@ function detail(s, list) {
     btn("Копировать", () => copy(area), "primary"),
     actions,
   );
+  if (s.requiresConsent)
+    modal.prepend(
+      el("small", "Только после нового обращения или явного согласия клиента."),
+    );
+  if (s.closed)
+    modal.prepend(
+      el(
+        "small",
+        "Не возобновляйте контакт. Если клиент просил не писать, ничего не отправляйте.",
+      ),
+    );
   if (s.reasons) {
     let d = el("details");
     d.append(
       el("summary", "Подсказка менеджеру"),
       el("p", "Возможные причины — " + s.reasons),
-      el("p", s.question),
+      el("p", s.technique || s.strategy),
+      el("p", s.strategy),
+      ...(s.questions || []).map((q) => el("p", q)),
+      el("p", "Избегайте — " + s.avoid.join(", ")),
+      el("p", "Заранее — " + s.preventive),
       el("p", "Следующий шаг — " + s.next),
     );
     modal.append(d);
@@ -251,6 +267,67 @@ function bookmark(params, message) {
     title: { ru: "Ответ AI", kk: "AI жауабы" },
   };
   return favorite(entry, true);
+}
+function preventive() {
+  const topics = {
+    1: "Стоимость курса",
+    11: "Срок начала подготовки",
+    20: "Сравнение школ",
+    14: "Самостоятельная подготовка",
+    15: "Онлайн или офлайн",
+    7: "Обсуждение с родителями",
+    40: "Учебная нагрузка",
+    51: "Доверие к компании",
+    9: "Выбор предметов",
+  };
+  const list = el("div", "", "preventive");
+  for (const [id, label] of Object.entries(topics)) {
+    const g = items.find((s) => s.category === "obj_" + id);
+    list.append(
+      btn(label, () => {
+        const area = input("Текст ответа", g.preventive, "textarea");
+        show(
+          label,
+          area,
+          btn("Копировать", () => copy(area), "primary"),
+          btn("Все темы", preventive),
+        );
+      }),
+    );
+  }
+  show(
+    "Превентивная обработка",
+    el("small", "Выберите одну тему, которая уже важна клиенту."),
+    list,
+  );
+}
+function staticReply(params, text, prior) {
+  const groups = [
+    ...new Map(
+      items.filter((s) => s.type === "obj").map((s) => [s.category, s]),
+    ).values(),
+  ];
+  const ids = classify(text, groups);
+  const closed = groups.find((s) => s.closed && ids.includes(s.category));
+  const category =
+    closed?.category ||
+    (params.type === "follow"
+      ? followCategory(text, ids)
+      : ids[0] || prior?.category);
+  if (!category) return builder();
+  const list = items
+    .filter(
+      (s) =>
+        s.category === category &&
+        [params.audience, "all"].includes(s.audience),
+    )
+    .sort(
+      (a, b) => Number(b.tone === params.tone) - Number(a.tone === params.tone),
+    );
+  const selected = list.filter((s) => s.language === params.language);
+  if (selected.length) return detail(selected[0], selected);
+  if (list.length) return detail(list[0], list);
+  builder();
 }
 function builder() {
   const f = {
@@ -409,6 +486,9 @@ function builder() {
     show(
       title(s),
       el("small", meta(s) + " · " + (i + 1) + " из " + list.length),
+      ...(s.requiresConsent || s.closed
+        ? [el("small", "Без согласия клиента не отправляйте сообщение.")]
+        : []),
       area,
       btn("Копировать", () => copy(area), "primary"),
       actions,
@@ -615,13 +695,22 @@ function render() {
           copy,
           builder,
           bookmark,
+          staticReply,
         }),
       "primary ai-open",
     );
-    root.append(hero, quick, ai, el("h2", "Частые возражения"), popular);
+    root.append(
+      hero,
+      quick,
+      ai,
+      btn("Превентивная обработка", preventive, "history"),
+      el("h2", "Частые возражения"),
+      popular,
+    );
     let pool = items.filter(
       (s) =>
         s.type === "follow" &&
+        !s.requiresConsent &&
         s.stage !== 4 &&
         (!state.lang || s.language === state.lang),
     );

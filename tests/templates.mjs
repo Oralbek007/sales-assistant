@@ -94,3 +94,23 @@ assert.equal(
   ),
   "Здравствуйте! Как идёт подготовка?",
 );
+for (const g of load("objections")) {
+  assert(
+    g.keywords.length >= 2 &&
+      g.strategy &&
+      g.preventive &&
+      g.avoid.length &&
+      g.questions.length,
+    g.category,
+  );
+  assert(new Set(g.responses.map((r) => r.message)).size >= 5);
+  assert(
+    new Set(g.responses.map((r) => r.technique).filter(Boolean)).size >= 5,
+  );
+  for (const kind of ["student", "parent"])
+    assert(g.responses.some((r) => r.audience === kind));
+}
+const scenarios = Map.groupBy(load("followups"), (s) => s.category);
+assert(scenarios.size >= 39);
+for (const group of scenarios.values())
+  assert(new Set(group.map((s) => s.message)).size >= 5);

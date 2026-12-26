@@ -8,5 +8,18 @@
   "paymentOptions": null,
   "promotions": null,
   "freeLessons": null,
-  "contacts": null
+  "contacts": null,
+  "videoFormat": null,
+  "lessonDuration": null,
+  "liveReviews": null,
+  "tutors": null,
+  "homework": null,
+  "groupAssessments": null,
+  "individualAssessments": null,
+  "mockTests": null,
+  "subjectDurations": null,
+  "prepayment": null,
+  "postCourseSupport": null,
+  "focusGroups": null,
+  "admissionHelp": null
 }
